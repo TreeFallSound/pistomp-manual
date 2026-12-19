@@ -63,6 +63,10 @@ Determines which hardware and handler classes are instantiated. `firstboot.sh` g
 
 `Hardwarefactory.create()` maps the version to a class: `[2.0, 3.0)` → `Pistompcore`, `[3.0, 4.0)` → `Pistomptre`. There is no v1 class; anything below 2.0 returns `None` and the app exits. firstboot says as much in a comment: v1 is no longer supported.
 
+## MIDI channels
+
+All MIDI channel values in config files are 0-based (`0–15`), except `hardware.midi.channel`, which is 1-based (`1–16`) for compatibility with existing `default_config.yml` files. `adapt_v1.py` subtracts 1 from `hardware.midi.channel`; per-control `midi_channel` overrides pass through unchanged. MOD-UI displays channel numbers as 1–16. See [MIDI channels]({{ '/using/configuration/#midi-channels' | url }}).
+
 ## Footswitches
 
 ```yaml

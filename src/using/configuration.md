@@ -65,6 +65,19 @@ hardware:
 
 Set automatically by `firstboot.sh` based on Pi model. Don't change this unless you know what you're doing.
 
+## MIDI channels
+
+MIDI channel values in config files are 0-based (`0–15`), with one exception: `hardware.midi.channel` is 1-based (`1–16`).
+
+| Field | Range | Loaded as |
+|-------|-------|-----------|
+| `hardware.midi.channel` | 1–16 | 0-based value, after subtracting 1 |
+| `midi_channel` on a footswitch, encoder, or analog control | 0–15 | 0-based value, unchanged |
+
+`hardware.midi.channel` keeps 1-based numbering for existing `default_config.yml` files. The field has shipped with 1-based numbering since v1.0.1. For example, `channel: 14` sends on the 0-based MIDI channel value 13, which MOD-UI shows as Channel 14.
+
+All other and future MIDI channel fields use 0-based numbering. MOD-UI shows 1-based channel numbers to the user.
+
 ## Footswitches
 
 ```yaml
@@ -112,8 +125,6 @@ hardware:
 | `tap_tempo` | Action for tap tempo mode (`set_mod_tap_tempo`) | — |
 
 Fields marked ✓ do something when you put them in a per-pedalboard `config.yml`. Fields marked — describe how the switch is wired, so they are read once at startup; a pedalboard config may carry them, but changing one there has no effect. Keep them in `default_config.yml`. See [Per-pedalboard overrides](#per-pedalboard-overrides) below.
-
-Note the two different channel conventions. `hardware.midi.channel` sets the base channel and is numbered 1–16, the way a MIDI device's front panel numbers it. A per-control `midi_channel` is a raw channel number, 0–15.
 
 ### Long-press actions
 
