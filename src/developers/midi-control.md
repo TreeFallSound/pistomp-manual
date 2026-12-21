@@ -54,7 +54,7 @@ A footswitch is a `Controller` that emits a switch event. The handler decides wh
 
 Config overlay per pedalboard can change MIDI CC, relay binding, preset, color, and longpress groups. The chord resolver is `FootswitchChords` (`pistomp/footswitch_chords.py`).
 
-Session recording is toggled by `toggle_recording`. MOD-UI owns the recording state. pi-Stomp sends `/recording/start` or `/recording/stop` on a worker thread and updates its `recording` flag from the WebSocket `recording` echo. A footswitch whose resolved `longpress` contains `toggle_recording` owns a `RecordingOverlay` that blinks its LED; the off phase yields to the normal LED state. A short press still runs the switch's normal press binding. `set_current_pedalboard()` stops a recording when the previous pedalboard had a recording footswitch and the new one has none.
+Session recording is toggled by `toggle_recording`. MOD-UI owns the recording state. pi-Stomp sends `recording-start` or `recording-stop` over WebSocket and updates its `recording` flag from the WebSocket `recording` echo. A footswitch whose resolved `longpress` contains `toggle_recording` owns a `RecordingOverlay` that blinks its LED; the off phase yields to the normal LED state. A short press still runs the switch's normal press binding. `set_current_pedalboard()` sends `recording-stop` when the previous pedalboard had a recording footswitch and the new one has none.
 
 ## Encoders
 
