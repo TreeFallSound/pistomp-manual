@@ -82,6 +82,8 @@ Each footswitch has an `id` (physical position), `adc_input` (analog pin), and `
 
 `longpress` accepts a handler name, a list of handler names (chords), or a single-key mapping (`{midi_CC: n}`, `{preset: UP|DOWN|<index>}`, `{pedalboard: UP|DOWN}`). The accepted handler names are the `LongpressName` literal in `schema_v1.py`; a test asserts that set matches the handler's callback map, so adding a callback without adding the name fails the suite.
 
+`toggle_recording` toggles MOD-UI session recording. A footswitch whose resolved `longpress` tuple contains `toggle_recording` receives a `RecordingOverlay`; the overlay comes from the resolved binding, not a separate config key. Switches that share the name form a chord and all receive the overlay. A short press still runs the normal press binding.
+
 ## Encoders
 
 ```yaml

@@ -48,6 +48,7 @@ The WebSocket bridge connects pi-Stomp to MOD-UI for real-time state synchroniza
 | `loading_end {snapshotId}` | `LoadingEndMessage` | Stash snapshot index; closes the outbound-suppression window |
 | `pedal_snapshot {id} {name}` | `PedalSnapshotMessage` | In-board snapshot change |
 | `transport {rolling} {beatsPerBar} {bpm} {syncMode}` | `TransportMessage` | Tempo and sync-mode state |
+| `recording start {filename}` / `recording stop {filename} {duration}` | `RecordingStateMessage` | Session recording state; updates `Modhandler.recording` and footswitch LED overlays |
 | `truebypass {left} {right}` | `TrueBypassMessage` | Hardware true-bypass relay state |
 | `size {width} {height}` | `SizeMessage` | MOD-UI canvas size |
 
@@ -57,6 +58,14 @@ Most arms have shorter fallback forms for truncated messages — `pedal_snapshot
 
 - `send_parameter(instance_id, symbol, value)` — set a plugin parameter
 - `send_bpm(bpm)` — set tap tempo BPM
+
+### Recording state
+
+MOD-UI owns session recording. pi-Stomp sends `GET /recording/start` or `GET /recording/stop` on a worker thread (`RecordingController`, `modalapi/recording.py`) so the 10 ms loop never blocks on HTTP. `Modhandler.recording` follows only the `recording` WebSocket echo. A start refused by MOD-UI is logged and leaves the state unchanged.
+
+`Hardware._owns_recording()` attaches a `RecordingOverlay` to a footswitch when its resolved `longpress` contains `toggle_recording`. The overlay blinks once per second at 50% duty. The on phase returns `LedFrame(True, REC_COLOR)`; the off phase returns the base frame, so the normal LED state shows through. `Footswitch.refresh_led()` and `FootswitchWidget._draw()` both render that frame.
+
+`set_current_pedalboard()` compares recording-overlay ownership before and after `Hardware.reinit()`. If recording is active, the previous pedalboard had a recording footswitch, and the new one has none, it sends `/recording/stop`. A short press on the footswitch still runs the normal press binding.
 
 ## Optimistic updates
 
