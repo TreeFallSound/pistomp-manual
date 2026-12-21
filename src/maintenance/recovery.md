@@ -43,6 +43,12 @@ If a package fails to install, recovery automatically restores the previous vers
 
 <img src="{{ '/assets/images/recovery-done.png' | url }}" alt="Update complete" class="figure-narrow">
 
+### Change the update channel
+
+In **System Menu** → **Updates and Recovery >**, select **Channel: Stable** (or the current channel). Select **Stable** for regular releases, **Testing** for pre-releases, or **Unstable** for development builds. Confirm the change, then open **Updates** to install available packages.
+
+When you return to **Stable**, recovery downgrades newer pi-Stomp packages if a stable version is available. Use **Stable** on stage. If the **Channel** row is missing on an older install, update `pistomp-recovery` first. The channel selector is available in stable version `0.1.0-40`.
+
 ### Unverified packages
 
 If installed package files no longer match what the system recorded (a `dpkg --verify` mismatch — e.g. a file was edited or corrupted), the recovery main menu shows an **N package(s) unverified** entry. Open it to see which packages are affected; reinstalling or updating them restores the recorded files.
