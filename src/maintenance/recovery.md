@@ -45,9 +45,7 @@ If a package fails to install, recovery automatically restores the previous vers
 
 ### Change the update channel
 
-In **System Menu** → **Updates and Recovery >**, select **Channel: Stable** (or the current channel). Select **Stable** for regular releases, **Testing** for pre-releases, or **Unstable** for development builds. Confirm the change, then open **Updates** to install available packages.
-
-When you return to **Stable**, recovery downgrades newer pi-Stomp packages if a stable version is available. Use **Stable** on stage. If the **Channel** row is missing on an older install, update `pistomp-recovery` first. The channel selector is available in stable version `0.1.0-40`.
+Use **Channel** in recovery to switch between **Stable**, **Testing**, and **Unstable**. See [Release Channels]({{ '/developers/release-channels/' | url }}) for instructions.
 
 ### Unverified packages
 
@@ -125,8 +123,6 @@ Audio is the deliberate omission: pi-Stomp rewrites the ALSA mixer state every t
 **Factory Reset** reverts one or more domains to their factory state. This wipes user data in the selected domains and restores the originals from the OS image. For plugins, this re-downloads the factory plugin archive.
 
 Both operations let you pick which domains to reset. You can reset just your pedalboards while keeping your config, or reset everything at once. In the recovery picker, Audio and Pedalboards don't appear in the list — they have their own entries on the main menu.
-
-<img src="{{ '/assets/images/recovery-confirm.png' | url }}" alt="Confirm dialog" class="figure-narrow">
 
 ## System actions
 

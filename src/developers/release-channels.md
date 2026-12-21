@@ -9,37 +9,34 @@ eleventyNavigation:
 
 # Release Channels
 
-pi-Stomp packages are delivered over apt from a GitHub Pages-hosted repository. Two suites run side by side on the same host:
+The update channel controls which pi-Stomp packages your device can install over the air.
 
-| Suite | Channel | Who receives it |
-|-------|---------|-----------------|
-| `trixie` | Production | Every device by default |
-| `trixie-testing` | Pre-release | Devices that opt in |
+| Channel | apt suite | Packages |
+|---------|-----------|----------|
+| **Stable** | `trixie` | Published releases. Use this channel for performances. |
+| **Testing** | `trixie-testing` | Pre-release packages and stable releases. |
+| **Unstable** | `trixie-unstable` | Development builds from `main`, plus testing and stable releases. |
 
-A package version containing `~` (set with `bump-version.sh --pre`) publishes to `trixie-testing`. A plain version publishes to `trixie`. Debian sorts `~` below the release it precedes, so a testing device converges back to production automatically on the next plain-version bump.
+Stable is the default on stable and release-candidate images. Testing images follow Testing. Testing and Unstable packages can break audio, stop the interface, or prevent startup.
 
-## Switching channels
+## Switch channels
 
-Every device ships with `~/extras/set-release-channel.sh`, which handles adding and removing the apt source, upgrading, and downgrading:
+1. Connect the pi-Stomp to the internet.
+2. Open **System Menu** → **Updates and Recovery >**.
+3. Select **Channel: Stable** (or the row that shows your current channel).
+4. Select **Stable**, **Testing**, or **Unstable**, then confirm.
+5. Return to **Updates** to install available updates.
 
-```bash
-sudo ~/extras/set-release-channel.sh testing    # switch to pre-release
-sudo ~/extras/set-release-channel.sh stable     # switch back to production
-~/extras/set-release-channel.sh status          # show current channel
-```
+<img src="{{ '/assets/images/recovery-channels.png' | url }}" alt="Update Channel menu with Stable, Testing, and Unstable" class="figure-narrow">
 
-If your device does not have the script, download it:
+The channel selector is available in stable `pistomp-recovery` `0.1.0-40`. If the **Channel** row is missing on an older installation, update `pistomp-recovery` first.
 
-```bash
-curl -sL https://raw.githubusercontent.com/TreeFallSound/pi-gen-pistomp/main/stage3/01-pistomp/files/extras/set-release-channel.sh \
-  -o ~/extras/set-release-channel.sh
-chmod +x ~/extras/set-release-channel.sh
-```
+When you switch to a more stable channel, recovery replaces newer installed pi-Stomp packages with older versions if the selected channel offers them. If none of the enabled sources offers a package, recovery leaves it installed.
 
-Switching to testing adds the `trixie-testing` apt source and runs `apt-get upgrade`. The stable source stays in place; with both present, apt sees both suites and picks the highest version of each package.
+## How packages reach each channel
 
-Switching to stable removes the testing source and downgrades any pi-Stomp packages with a `~` version back to the stable candidate. System packages are not touched.
+A plain version in `debian/changelog` publishes to Stable. A version with `~` (`bump-version.sh --pre`) publishes to Testing. Changes merged to `main` without a version bump publish as snapshots to Unstable.
 
-## No warranty
+apt selects the highest available version from the enabled sources. A final release sorts above its pre-release, so a device on Testing can install the final version when it becomes available.
 
-Testing packages are pre-releases. They can contain bugs that break audio, hang the UI, or prevent boot. Do not run testing on a device you rely on for performance. If a testing package breaks your device, re-flash the production image or switch back to stable.
+See the [OTA guide](https://github.com/TreeFallSound/pi-gen-pistomp/blob/main/docs/OTA.md#opting-a-device-into-testing-or-unstable) for manual apt source setup.
