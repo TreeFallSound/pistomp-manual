@@ -94,7 +94,7 @@ Two apt suites are served from the `gh-pages` branch of `pi-gen-pistomp`:
 
 A package version containing `~` (e.g. `3.2.1-0~pre4`, set with `./scripts/bump-version.sh --pre <pkg> "..."`) publishes to `trixie-testing` and the GitHub Release is flagged as prerelease. A plain version (no `~`) publishes to `trixie`. Production devices never see `~` versions; testing devices converge back to production automatically on the next plain-version bump because Debian's `~` sorts below the release it precedes.
 
-To switch a device between stable and testing, see [Release Channels]({{ '/developers/release-channels/' | url }}).
+To change the update channel on a device, see [Release Channels]({{ '/developers/release-channels/' | url }}).
 
 Images are cut by pushing a `release/<version>` git tag. The tag suffix encodes the channel:
 
