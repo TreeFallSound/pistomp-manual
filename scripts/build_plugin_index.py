@@ -11,9 +11,9 @@ Usage: scripts/build_plugin_index.py [--pi-gen DIR] [LV2_DIR...]
 LV2_DIR defaults to ~/lv2. Give the directories in the device's LV2_PATH order:
 the extracted lv2plugins.tar.gz, then a copy of the pedal's /usr/lib/lv2.
 
-Author, license and source come from a pi-gen-pistomp checkout (default
-../pi-gen-pistomp): licenses/lv2-sources.json for the tarball, and
-debian/copyright for the plugins it packages.
+Author, license and source come from src/_data/lv2-sources.json for the
+tarball, and from debian/copyright in a pi-gen-pistomp checkout (default
+../pi-gen-pistomp) for the plugins it packages.
 """
 
 import argparse
@@ -71,9 +71,9 @@ def package_facts(copyright_file: str) -> dict:
     }
 
 
-def load_facts(pi_gen: str) -> dict[str, dict]:
+def load_facts(sources: str, pi_gen: str) -> dict[str, dict]:
     """Author, license and source for each bundle."""
-    with open(os.path.join(pi_gen, "licenses", "lv2-sources.json")) as f:
+    with open(sources) as f:
         data = json.load(f)
     facts = {
         bundle: {"license": s["license"], "source": s["source"], "author": s["author"]}
@@ -175,7 +175,10 @@ def main():
     for lv2_dir in lv2_dirs:
         if not os.path.isdir(lv2_dir):
             sys.exit(f"error: {lv2_dir} is not a directory")
-    facts = load_facts(os.path.expanduser(args.pi_gen))
+    facts = load_facts(
+        os.path.join(repo_root, "src", "_data", "lv2-sources.json"),
+        os.path.expanduser(args.pi_gen),
+    )
 
     # When two bundles list the same plugin URI, resolve it the way lilv does in
     # lilv_world_compare_versions: the highest lv2:minorVersion.microVersion
@@ -219,7 +222,7 @@ def main():
         print("\n".join(collisions), file=sys.stderr)
 
     if unlisted:
-        sys.exit(f"error: no license data in pi-gen-pistomp for: {', '.join(unlisted)}")
+        sys.exit(f"error: not in src/_data/lv2-sources.json: {', '.join(unlisted)}")
 
     out_path = os.path.join(repo_root, "src", "_data", "plugins.json")
     with open(out_path, "w") as f:
