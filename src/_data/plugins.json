@@ -9,7 +9,7 @@
     "comment": "The MOD 2Voices is a pitch-shifter featuring two outputs with independent pitch-shift controls. The pitch of the input signal can be shifted anywhere between -12 semitones down, and +24 semitones up. Particularly relevant for low-CPU use cases.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-1.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-pitchshifter",
     "version": "0.4"
   },
@@ -199,7 +199,7 @@
     "comment": "The AMS Env is a Control Voltage envelope module with added spice. It features extra parameters for hold and delay as well as a variable scale which scales the whole duration of the envelope.\n\nFeatures:\nPorted from the AlsaModularSynth, a free and open-source project.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "blablack; MOD port",
+    "maintainer": "Matthias Nagorni and AlsaModularSynth contributors; LV2 port by Aurelien Leblond",
     "source": "https://github.com/mod-audio/mod-ams-lv2",
     "version": "1.0"
   },
@@ -211,7 +211,7 @@
     "comment": "The AMS LFO2 module is a Control Voltage LFO which offers a variety of waveforms: sine, triangle, sawtooth up, sawtooth down, square and Sample & Hold. It also has an input that can be used to reset the phase of the LFO, and a control to set the phase-angle.\n\nFeatures:\nPorted from the AlsaModularSynth, a free and open-source project.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "blablack; MOD port",
+    "maintainer": "Matthias Nagorni and AlsaModularSynth contributors; LV2 port by Aurelien Leblond",
     "source": "https://github.com/mod-audio/mod-ams-lv2",
     "version": "1.0"
   },
@@ -223,7 +223,7 @@
     "comment": "The AMS VCA Exp module is an exponential Voltage Controlled Amplifier used for volume modulation. It allows you to, for instance, modulate the output of the AMS VCO3 using the control voltage signal of the AMS Env.\n\nFeatures:\nPorted from the AlsaModularSynth, a free and open-source project.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "blablack; MOD port",
+    "maintainer": "Matthias Nagorni and AlsaModularSynth contributors; LV2 port by Aurelien Leblond",
     "source": "https://github.com/mod-audio/mod-ams-lv2",
     "version": "1.0"
   },
@@ -235,7 +235,7 @@
     "comment": "The AMS VCA Lin module is a linear Voltage Controlled Amplifier used for volume modulation. It allows you to, for instance, modulate the output of the AMS VCO3 using the control voltage signal of the AMS Env.\n\nFeatures: \nPorted from the AlsaModularSynth, a free and open-source project.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "blablack; MOD port",
+    "maintainer": "Matthias Nagorni and AlsaModularSynth contributors; LV2 port by Aurelien Leblond",
     "source": "https://github.com/mod-audio/mod-ams-lv2",
     "version": "1.0"
   },
@@ -247,7 +247,7 @@
     "comment": "The AMS VCF module is a voltage controlled filter which offers a wide variety of filter types and flavours (multiple low-pass and band-pass flavours, as well as a high-pass and notch option). Additionally, it enables you to use other CV signals to modulate some of its features, such as frequency and resonance. \n\nFeatures: \nPorted from the AlsaModularSynth, a free and open-source project.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "blablack; MOD port",
+    "maintainer": "Matthias Nagorni and AlsaModularSynth contributors; LV2 port by Aurelien Leblond",
     "source": "https://github.com/mod-audio/mod-ams-lv2",
     "version": "1.0"
   },
@@ -259,7 +259,7 @@
     "comment": "The AMS VCO3 is an oscillator module which can generate multiple waveforms (sine, square, triangle, sawtooth). Additionally, it features CV inputs that can be used for frequency and pulse-width modulation, as well as a Sync input which allows for various types of oscillator sync sounds. \n\nFeatures: \nPorted from the AlsaModularSynth, a free and open-source project.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "blablack; MOD port",
+    "maintainer": "Matthias Nagorni and AlsaModularSynth contributors; LV2 port by Aurelien Leblond",
     "source": "https://github.com/mod-audio/mod-ams-lv2",
     "version": "1.0"
   },
@@ -313,7 +313,7 @@
     "comment": "Attenuverter Booster multiplies the CV signal by any given value between -10 and +10.\nThe plugin can also be used to set an offset to the incomming signal.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "3.0"
   },
@@ -395,7 +395,7 @@
     "comment": "Audio to CV converts an audio signal to a control voltage signal.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "3.0"
   },
@@ -449,7 +449,7 @@
     "comment": "A band pass filter, \"Freq\" determines its Center frequency, \"Q\" works on the filter bandwith and \"Order\" is the filter's order\n(or how fast frequencies above the higher cutoff frequency and below the lower cutoff frequency will decay).\nHigher the order, faster the decay.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "0.0"
   },
@@ -1329,7 +1329,7 @@
     "comment": "The Capo is a pitch-shifter that can raise the pitch with a maximum of +12 semitones (steps). It is more limited than the SuperCapo, but it also uses less processing power, allowing you to use the resources for other plugins!\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-1.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-pitchshifter",
     "version": "0.4"
   },
@@ -1541,7 +1541,7 @@
     "comment": "Control to CV enables you to generate a control voltage signal from a control value.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "3.0"
   },
@@ -1569,7 +1569,7 @@
     "comment": "The Two Way CrossOver is a simple and effective filter for splitting your signal in two different frequency ranges. \nIt acts by applying a high pass filter and a low pass filter on each other outputs.\nThe Frequency knob defines on which frequency you want to start filtering the signal, while the Order switch indicates how intensively the cutoff frequency will decay. \n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.0"
   },
@@ -1583,7 +1583,7 @@
     "comment": "This plugin receives an input signal and outputs 3 filtered signals. First one is filtered with a low pass filter (LPF), the second with a band pass filter (BPF) and the third with a high pass filter (HPF), cutoff frequency used on LPF and as the lower frequency from BPF is controlled by \"Freq 1\" and cutoff frequency used as the higher frequency on BPF and in HPF is controlled by \"Freq 2\". \"Order\" indicates filter's orders (or how fast frequencies above (in HPF) or below (in LPF) the cutoff frequency will decay. Higher the order, faster the decay) .\"Gain 1\", \"Gain 2\" and \"Gain 3\" controls the gains of all outputs respectively.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.0"
   },
@@ -1679,7 +1679,7 @@
     "comment": "The MOD CV ABS performs a mathematical operation on the signal that is particularly useful for algorithmic and generative patches. The plugin converts the incoming CV value to an absolute value, which means that it returns the distance between the incoming value and zero. The result is that all negative input values will become positive on the output.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1691,7 +1691,7 @@
     "comment": "CV Clock generates CV clock pulses or square waves in multiple divisions. The clock can run in free mode or be signed with the host tempo.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "3.0"
   },
@@ -1703,7 +1703,7 @@
     "comment": "A variable CV gate that has a parameter to set the value that opens the gate and a parameter that sets the value that closes the gate.\n\nThe plugin sends the input signal to the output whenever the gate is opened. When the gate is closed, the output will send the value 0v.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1715,7 +1715,7 @@
     "comment": "The CV Meter displays the value of the current incoming CV signal and the lowest and highest measured value over time.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1727,7 +1727,7 @@
     "comment": "The MOD CV Parameter Modulation plugin is a control voltage utility specifically designed for use with MOD Devices\u2019 products.\nIts purpose is to facilitate mapping internal control voltage signals to plugin parameters, using the \u201cmanage CV ports\u201d feature.\n\nThe PARAMETER VALUE sets the initial value (before modulation is applied) of the mapped plugin parameter.\nThe MODULATION DEPTH sets the amount of modulation on the mapped plugin parameter, coming from the control voltage input of the CV Parameter Modulation plugin. To invert the polarity of the modulation, set this parameter to a negative amount.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1739,7 +1739,7 @@
     "comment": "The MOD CV Range Divider routes the incoming signal to one of its two outputs based on the configured range and the value of the incoming signal. If the signal is within the set range it goes to the first output, when the signal is out of range it\u2019s routed to the second output.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "3.0"
   },
@@ -1751,7 +1751,7 @@
     "comment": "The MOD CV Round performs multiple mathematical operations that are useful for algorithmic and generative patches. Each operation has its own dedicated output. The operations are round, ceil, floor and fraction.\n\nFor example if the incoming signal would be 1.4v the plugin would return a rounded value of 1.0v, the ceiled value of 2.0v, the floored value of 1.0v and the fraction which would be 0.4v.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1763,7 +1763,7 @@
     "comment": "CV Switchbox 1-2 routes one cv input to either one of the two outputs.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1775,7 +1775,7 @@
     "comment": "CV Switchbox 1-3 routes one cv input to either one of the three outputs.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1787,7 +1787,7 @@
     "comment": "CV Switchbox 2-1 routes either one of the two cv inputs to one cv output.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1799,7 +1799,7 @@
     "comment": "CV Switchbox 3-1 routes either one of the three cv inputs to one cv output.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -1894,7 +1894,7 @@
     "comment": "A powerful mono compressor.",
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "Damien Zammit, Robin Gareus, DISTRHO",
+    "maintainer": "Damien Zammit, Robin Gareus and others; ported by DISTRHO",
     "source": "https://github.com/DISTRHO/DIE-Plugins",
     "version": "2.2"
   },
@@ -1908,7 +1908,7 @@
     "comment": "A powerful stereo compressor.",
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "Damien Zammit, Robin Gareus, DISTRHO",
+    "maintainer": "Damien Zammit, Robin Gareus and others; ported by DISTRHO",
     "source": "https://github.com/DISTRHO/DIE-Plugins",
     "version": "2.2"
   },
@@ -1922,7 +1922,7 @@
     "comment": "A simple delay plugin",
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "Damien Zammit, Robin Gareus, DISTRHO",
+    "maintainer": "Damien Zammit, Robin Gareus and others; ported by DISTRHO",
     "source": "https://github.com/DISTRHO/DIE-Plugins",
     "version": "4.2"
   },
@@ -1936,7 +1936,7 @@
     "comment": "A basic 4 band EQ.",
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "Damien Zammit, Robin Gareus, DISTRHO",
+    "maintainer": "Damien Zammit, Robin Gareus and others; ported by DISTRHO",
     "source": "https://github.com/DISTRHO/DIE-Plugins",
     "version": "2.2"
   },
@@ -1950,7 +1950,7 @@
     "comment": "A powerful mono expander",
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "Damien Zammit, Robin Gareus, DISTRHO",
+    "maintainer": "Damien Zammit, Robin Gareus and others; ported by DISTRHO",
     "source": "https://github.com/DISTRHO/DIE-Plugins",
     "version": "2.2"
   },
@@ -1964,7 +1964,7 @@
     "comment": "A powerful stereo expander",
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "Damien Zammit, Robin Gareus, DISTRHO",
+    "maintainer": "Damien Zammit, Robin Gareus and others; ported by DISTRHO",
     "source": "https://github.com/DISTRHO/DIE-Plugins",
     "version": "2.2"
   },
@@ -1978,7 +1978,7 @@
     "comment": "The DIE Fluid Synth is a generator plugin that makes use of SF2 Instrument files (with support for the unofficial vorbis/flac-encoded SF3 format).\nUpload your own instruments to your MOD Device through the file manager, and use this plugin to play them by sending MIDI notes to its input.\nThe entire file is loaded into RAM.\n\nSome SF2 Instrument files contain multiple patches, and some are even multi-timbral, using a MIDI channel per timbre.\nMIDI program changes can be used to change the instrument patch for the respective MIDI channel.\n\nThe plugin can tweak the chorus and reverb defined in the SF2 instrument.\nThe chorus is capable of a wide range of sounds, from thickening the sound to all-out wacky modulation, while the reverb helps giving that finishing touch to the sound.\n\nFeatures:\nOriginal plugin from Ardour Community Effects, based on Fluid Synth engine\nAdapted & maintained by DISTRHO\nGUI by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "Damien Zammit, Robin Gareus, DISTRHO",
+    "maintainer": "Damien Zammit, Robin Gareus and others; ported by DISTRHO",
     "source": "https://github.com/DISTRHO/DIE-Plugins",
     "version": "2.2"
   },
@@ -1992,7 +1992,7 @@
     "comment": "A Schroeder Reverberator",
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "Damien Zammit, Robin Gareus, DISTRHO",
+    "maintainer": "Damien Zammit, Robin Gareus and others; ported by DISTRHO",
     "source": "https://github.com/DISTRHO/DIE-Plugins",
     "version": "2.4"
   },
@@ -2034,7 +2034,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-3.0",
-    "maintainer": "blablack",
+    "maintainer": "Aurelien Leblond (blablack)",
     "source": "https://github.com/blablack/deteriorate-lv2",
     "version": null
   },
@@ -2048,7 +2048,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-3.0",
-    "maintainer": "blablack",
+    "maintainer": "Aurelien Leblond (blablack)",
     "source": "https://github.com/blablack/deteriorate-lv2",
     "version": null
   },
@@ -2062,7 +2062,7 @@
     "comment": "Dragonfly Early Reflections is a reverb effect based on Moorer's early reflection model.\nThis is the same algorithm used in Dragonfly Hall and Dragonfly Room, but without any late reverberation algorithm.\n\nThere are eight Reflection types to pick from; The names are primarily meant to be memorable, and are only vaguely related to how each reflection type sounds.\n\nThe plugin has controls to set the Wet Level, Dry Level, Size and Width. It also comes with post-reverb Low cut and High cut parameters.\n\nFeatures:\nPlugin by Michael Willis\nBased on Freeverb3 VST\nGUI by FistfulOfStars",
     "commentTruncated": true,
     "license": "GPL-3.0-or-later",
-    "maintainer": "Michael Willis, Rob vd Berg",
+    "maintainer": "Michael Willis, Rob van den Berg",
     "source": "https://github.com/falkTX/dragonfly-reverb",
     "version": "4.6"
   },
@@ -2076,7 +2076,7 @@
     "comment": "Dragonfly Hall Reverb is a high fidelity reverb effect.\nIt is primarily intended for use as a concert hall reverb.\nIt also has numerous smaller presets representing rooms, studios, and chambers. \n\nPlease note that the Dry Level, Early Level, Early Send and Late Level controls are decoupled from the preset.\nThis allows you to set the levels and explore the different presets without the levels changing.\n\nThe plugin has basic controls to set the Size, Width, Predelay and Decay.\nThere are also more advanced controls to further tweak the reverb: Diffuse, Modulation, Spin and Wander.\nFinally, there are two filter sections (High and Low) with Cut, Cross and Mult controls.\n\nFeatures:\nPlugin by Michael Willis\nBased on Hibiki Reverb from Freeverb3 VST\nGUI by FistfulOfStars",
     "commentTruncated": true,
     "license": "GPL-3.0-or-later",
-    "maintainer": "Michael Willis, Rob vd Berg",
+    "maintainer": "Michael Willis, Rob van den Berg",
     "source": "https://github.com/falkTX/dragonfly-reverb",
     "version": "4.6"
   },
@@ -2090,7 +2090,7 @@
     "comment": "Dragonfly Plate is an easy to use, high fidelity plate reverb plugin.\n\nIt comes with a variety of plate and tank presets for you to explore.\nPlease note that Wet level and Dry level controls are decoupled from the preset.\nThis allows you to set the levels and explore the different presets without the levels changing.\n\nThere are three different Reverb types available:\n- Simple, a thin plate algorithm with a sparse tail and some slight early reflections\n- Nested, a thick plate algorithm with a dense tail and no early reflections\n- Tank, a tank algorithm based on Jon Dattorro's Effect Design paper\n\nThe plugin has controls to set the Width, Predelay and Decay.\nIt also comes with pre-reverb Low cut and High cut parameters, and a Dampen control which controls a low pass filter applied to the reverb algorithm's internal feedback loop.\n\nFeatures:\nPlugin by Michael Willis\nBased on Nverb and STRev from Freeverb3 VST\nGUI by FistfulOfStars",
     "commentTruncated": true,
     "license": "GPL-3.0-or-later",
-    "maintainer": "Michael Willis, Rob vd Berg",
+    "maintainer": "Michael Willis, Rob van den Berg",
     "source": "https://github.com/falkTX/dragonfly-reverb",
     "version": "4.6"
   },
@@ -2104,7 +2104,7 @@
     "comment": "Dragonfly Room Reverb is a high fidelity reverb effect.\nIt has several different room presets, as well as a small number of hall presets and effect presets.\n\nPlease note that the Dry Level, Early Level, Early Send and Late Level controls are decoupled from the preset.\nThis allows you to set the levels and explore the different presets without the levels changing.\n\nThe plugin has basic controls to set the Size, Width, Predelay and Decay.\nThere are also more advanced controls to further tweak the reverb: Diffuse, Spin and Wander.\nFinally, there are two filter sections with controls for: High Cut, Early Damp, Late Damp, Low Cut, Low Boost and Boost Freq.\n\nFeatures:\nPlugin by Michael Willis\nBased on ProG Reverb from Freeverb3VST\nGUI by FistfulOfStars",
     "commentTruncated": true,
     "license": "GPL-3.0-or-later",
-    "maintainer": "Michael Willis, Rob vd Berg",
+    "maintainer": "Michael Willis, Rob van den Berg",
     "source": "https://github.com/falkTX/dragonfly-reverb",
     "version": "4.6"
   },
@@ -2118,7 +2118,7 @@
     "comment": "Drop is a pitch-shifter that can drop the pitch to a maximum of -12 semitones (steps). Have more control over your processing power by adjusting the fidelity of the plugin. A lower fidelity means a less pristine sound, but less processing power and vice-versa.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-1.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-pitchshifter",
     "version": "0.2"
   },
@@ -2202,7 +2202,7 @@
     "comment": "The DS1 is modeled after the legendary BOSS DS-1(*), a distortion pedal mainly used for guitar.\n\nSimply put, the DS1 distortion pedal is a modern classic. It was first produced in 1978 and is still widely popular. No wonder it was part of pedalboards from great names such as Kurt Cobain, Joe Satriani, Steve Vai and Josh Klinghoffer.\n\nThe DS1 features three knobs which can take the sound in a variety of different directions. By cranking up its tone levels and distortion knobs, you can pull out a range of different tones, from subtle bite to rich crunch to all-out fuzz. The midrange on the DS1 is scooped, giving it a distinct tonal flavor, which many players prefer. Want sonic reference? Give Nirvana's \"Smells Like Teen Spirit\" a listen - all that crunch came courtesy of a DS1.\n\nFeatures:\nModeled by MOD Devices\nBased on the classic BOSS DS-1(*)\n\n(*) 'Other product names modeled in this software are trademarks of their respective companies that do not endorse and are not associated or affiliated with MOD.\nBOSS DS-1 is a trademark or trade name of another manufacturer and was used merely to identify the product whose sound was reviewed in the creation of this product. All other trademarks are the property of their respective holders.'",
     "commentTruncated": true,
     "license": "GPL-3.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-distortion",
     "version": "0.0"
   },
@@ -2608,7 +2608,7 @@
     "comment": "Simple mono volume gain plugin without \"zipping\" noise when messing around with the gain parameter.\nAlso available in a stereo version.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.0"
   },
@@ -2622,7 +2622,7 @@
     "comment": "A simple stereo volume gain plugin without \"zipping\" noise when messing around with the gain parameter.\nAlso available in a mono version. \n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.0"
   },
@@ -2734,7 +2734,7 @@
     "comment": "A realtime granulator plays small chunks of audio in the delay time setted",
     "commentTruncated": false,
     "license": "GPL-2.0",
-    "maintainer": "Pjotr Lasschuit",
+    "maintainer": "Mayank Sanganeria, Pjotr Lasschuit",
     "source": "https://github.com/pjotrompet/freaked",
     "version": "1.0"
   },
@@ -2748,7 +2748,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-3.0",
-    "maintainer": "blablack",
+    "maintainer": "Aurelien Leblond (blablack)",
     "source": "https://github.com/blablack/deteriorate-lv2",
     "version": null
   },
@@ -2762,7 +2762,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-3.0",
-    "maintainer": "blablack",
+    "maintainer": "Aurelien Leblond (blablack)",
     "source": "https://github.com/blablack/deteriorate-lv2",
     "version": null
   },
@@ -4344,7 +4344,7 @@
     "comment": "The Harmonizer is a (relatively) simple harmonizer plugin that allows you to set the scale to either Major, Minor, or Minor Harmonic, and then shift up a +3rd or +6th, or down a -3rd or -6th in that scale. As with nearly all harmonizers, you will have to play in the correct key (which can also be configured).\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-1.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-pitchshifter",
     "version": null
   },
@@ -4358,7 +4358,7 @@
     "comment": "It\u2019s a 2-voice harmonizer plugin that allows you to set the scale(*) to either Major, Minor, or Minor Harmonic, and then shift anywhere between down an -8th and up an +8th in that scale. Like with nearly all harmonizers, you will have to play in the correct key (which can also be configured). \n\nThe \u201cMode\u201d switch has three settings, in the first setting, it will mute the harmonized note when playing outside the scale. In the second setting, it will play the harmonized note, regardless of whether it is within the scale or not. In the third (\u201cBend\u201d) setting, it behaves like the second setting, while also allowing you to bend notes, allowing for smooth transitions between harmonized notes. \n\nAll plugins in the MOD-pitchshifter family have an option to set the fidelity of the plugin. As you lower the fidelity, the sound will become less pristine, but the plugin will also use less processing. The opposite holds true for increasing the fidelity, this will grant you a clearer pitch-shifted signal at the cost of significantly more processing being used. \n\n*The Lo-Fi setting is reminiscent of bit-crushed sounds, if you are looking for those synthesizer-like basslines, or dirty octave-up sounds, this is your setting!\n*The Hi-Fi setting is great if you are looking to emulate (for example) something like a 12-string guitar, be sure to mind that CPU-meter in the bottom-right of the screen though! \n*The settings in between are created to let you make the perfect trade-off between quality and performance. \n\nA hint for making the right decision: the more you shift the pitch up, the higher you will need to set the Fidelity to get a clear sound. \n\n(*) The scale can be set by pressing the gear at the top-right corner of the plugin, in a future release, the interface will support doing this without entering the settings.",
     "commentTruncated": true,
     "license": "GPL-1.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-pitchshifter",
     "version": null
   },
@@ -4372,7 +4372,7 @@
     "comment": "It\u2019s a custom-scale harmonizer plugin that allows you to create your own scale by moving up and down the sliders. With the slider all the way up, the harmonizer will shift the pitch up by +12 semitones. With the slider all the way down, the harmonizer will shift the pitch down by -12 semitones. Like with nearly all harmonizers, you will have to play in the correct key (which can also be configured). \n\nAll plugins in the MOD-pitchshifter family have an option to set the fidelity of the plugin. As you lower the fidelity, the sound will become less pristine, but the plugin will also use less processing. The opposite holds true for increasing the fidelity, this will grant you a clearer pitch-shifted signal at the cost of significantly more processing being used. \n\n*The Lo-Fi setting is reminiscent of bit-crushed sounds, if you are looking for those synthesizer-like basslines, or dirty octave-up sounds, this is your setting!\n*The Hi-Fi setting is great if you are looking to emulate (for example) something like a 12-string guitar, be sure to mind that CPU-meter in the bottom-right of the screen though! \n*The settings in between are created to let you make the perfect trade-off between quality and performance. \n\nA hint for making the right decision: the more you shift the pitch up, the higher you will need to set the Fidelity to get a clear sound.",
     "commentTruncated": true,
     "license": "GPL-1.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-pitchshifter",
     "version": null
   },
@@ -4594,7 +4594,7 @@
     "comment": "A simple high pass filter, \"Freq\" determines its cutoff frequency and \"Order\" the filter order, or how fast frequencies above the cutoff frequency will decay. Higher the order, faster the decay.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "0.0"
   },
@@ -4968,7 +4968,7 @@
     "comment": "The MOD CV Logic Operators is a CV plugin that can do all the common logic operations.\nThe included operators are; INV, NAND, AND, OR, NOR, XOR and XNOR. If the outcome is false the plugin outputs 0v, if true it outputs 10v.\n\n\nThe threshold value that is used to determine if an incoming signal is true or false can be adjusted with the switchpoint parameter.\n\nLastly, there is the hysteresis parameter. This parameter can be used to create a different  switchpoint for true and false. For example when the switchpoint parameter is set to 5v and the hysteresis parameter is set to 2v, the switch point for true will be at 6v and the switchpoint for false will be at 4v.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "2.0"
   },
@@ -4996,7 +4996,7 @@
     "comment": "A simple low pass filter, \"Freq\" determines its cutoff frequency and \"Order\" the filter order, or how fast frequencies above the cutoff frequency will decay. Higher the order, faster the decay.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "0.0"
   },
@@ -5650,7 +5650,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "falkTX",
+    "maintainer": "falkTX, Milk Brewster",
     "source": "https://github.com/falkTX/Carla",
     "version": null
   },
@@ -5664,7 +5664,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "falkTX",
+    "maintainer": "falkTX, Milk Brewster",
     "source": "https://github.com/falkTX/Carla",
     "version": null
   },
@@ -5720,7 +5720,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "falkTX",
+    "maintainer": "falkTX, Milk Brewster",
     "source": "https://github.com/falkTX/Carla",
     "version": null
   },
@@ -5860,7 +5860,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "falkTX",
+    "maintainer": "falkTX, Milk Brewster",
     "source": "https://github.com/falkTX/Carla",
     "version": null
   },
@@ -5888,7 +5888,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "falkTX",
+    "maintainer": "falkTX, Milk Brewster",
     "source": "https://github.com/falkTX/Carla",
     "version": null
   },
@@ -6084,7 +6084,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "falkTX",
+    "maintainer": "falkTX, Milk Brewster",
     "source": "https://github.com/falkTX/Carla",
     "version": null
   },
@@ -6182,7 +6182,7 @@
     "comment": "The SwitchBox 1-2 allows you to route the MIDI input to one of the two MIDI outputs of the plugin.\n\nSwitch the routing on the fly by mapping the target control.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-midi-utilities",
     "version": "2.0"
   },
@@ -6196,7 +6196,7 @@
     "comment": "The SwitchBox 1-2 2C allows you to route the dual MIDI input to one of the two dual MIDI outputs of the plugin.\n\nSwitch the routing on the fly by mapping the target control.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-midi-utilities",
     "version": "2.0"
   },
@@ -6210,7 +6210,7 @@
     "comment": "The SwitchBox 1-3 allows you to route the MIDI input to one of the three MIDI outputs of the plugin.\n\nSwitch the routing on the fly by mapping the target control.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-midi-utilities",
     "version": "2.0"
   },
@@ -6224,7 +6224,7 @@
     "comment": "The MIDI SwitchBox 2-1 allows you to route one of the two MIDI inputs to the single MIDI output of the plugin.\n\nSwitch the routing on the fly by mapping the source control.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-midi-utilities",
     "version": "2.0"
   },
@@ -6238,7 +6238,7 @@
     "comment": "The SwitchBox 2-1 2C allows you to route one of the dual MIDI outputs to the dual MIDI output of the plugin.\n\nSwitch the routing on the fly by mapping the source control.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-midi-utilities",
     "version": "2.0"
   },
@@ -6252,7 +6252,7 @@
     "comment": "The MIDI SwitchBox 3-1 allows you to route one of the three MIDI inputs to the single MIDI output of the plugin.\n\nSwitch the routing on the fly by mapping the source control.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-midi-utilities",
     "version": "2.0"
   },
@@ -6278,7 +6278,7 @@
     "comment": "MIDI to CV mono converts a midi message to monophonic control voltage, 1/12 volt per note. It also features a retrigger knob, which retriggers the gate when it switches back to a previous voice that is still active. This is particularly useful when combined with short envelopes.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "3.1"
   },
@@ -6290,7 +6290,7 @@
     "comment": "MIDI to CV poly enables you to convert a midi message to polyphonic control voltages, 1/12 volt per note.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.1"
   },
@@ -6304,7 +6304,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "falkTX",
+    "maintainer": "falkTX, Milk Brewster",
     "source": "https://github.com/falkTX/Carla",
     "version": null
   },
@@ -6735,7 +6735,7 @@
     "comment": "The MOD Big Muff is inspired by the classic Electro-Harmonix Big Muff Pi(*).\nThis massive pedal has defined the sound of rock guitar!\n\nThroughout the late 1960s and early 1970s the fuzz revolution took place spicing up rock and roll music. The Electro-Harmonix Big Muff Pi* was one of its greatest representatives. \n\nIts rich tone and creamy, violin-like sustain made its name among legends of all times and styles - from Hendrix and Pink Floyd, to Sonic Youth and the White Stripes.\n\nFeatures:\nModeled by MOD Devices\nBased on the classic Electro-Harmonix Big Muff Pi*\n\n(*) 'Other product names modeled in this software are trademarks of their respective companies that do not endorse and are not associated or affiliated with MOD.\nElectro-Harmonix Big Muff Pi is a trademark or trade name of another manufacturer and was used merely to identify the product whose sound was reviewed in the creation of this product. All other trademarks are the property of their respective holders.'",
     "commentTruncated": true,
     "license": "GPL-3.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-distortion",
     "version": "0.0"
   },
@@ -6763,7 +6763,7 @@
     "comment": "Peak to CC",
     "commentTruncated": false,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-midi-utilities",
     "version": "0.0"
   },
@@ -6943,7 +6943,7 @@
     "comment": "This plugin generates random CV values within a configurable range. A new random value can be generated by pressing the trigger button, or by sending a value greater than or equal to 1v to the CV input port.\n\nThe value on the CV input needs to drop down below 1v before a new value can be triggered again.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -7958,7 +7958,7 @@
     "comment": "Plugin to limit the speed of the rise and fall times of a CV signal.\n\nFeatures:\nPlugin by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-cv-plugins",
     "version": "1.0"
   },
@@ -8168,7 +8168,7 @@
     "comment": "It\u2019s a pitch-shifter that can raise the pitch with a maximum of +24 semitones (steps). It has a bigger range than the Capo, but it also uses more processing power. If +12 semitones up are enough for you, consider using the regular Capo plugin.\n\nAll plugins in the MOD-pitchshifter family have an option to set the fidelity of the plugin. As you lower the fidelity, the sound will become less pristine, but the plugin will also use less processing. The opposite holds true for increasing the fidelity, this will grant you a clearer pitch-shifted signal at the cost of significantly more processing being used. \n\n*The Lo-Fi setting is reminiscent of bit-crushed sounds, if you are looking for those synthesizer-like basslines, or dirty octave-up sounds, this is your setting!\n*The Hi-Fi setting is great if you are looking to emulate (for example) something like a 12-string guitar, be sure to mind that CPU-meter in the bottom-right of the screen though! \n*The settings in between are created to let you make the perfect trade-off between quality and performance. \n\nA hint for making the right decision: the more you shift the pitch up, the higher you will need to set the Fidelity to get a clear sound.",
     "commentTruncated": true,
     "license": "GPL-1.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-pitchshifter",
     "version": null
   },
@@ -8182,7 +8182,7 @@
     "comment": "Inspired by the classic DigiTech Whammy\u00a9 (*), this pitch-shifter can shift an input pitch from -12 semitones down to +24 semitones up. Originally launched in the early 90\u2019s, the DigiTech Whammy\u00a9 (*) aimed to emulate the sounds of a guitar bar vibrato with an enhanced pitch range.\n\nFeatures:\nModeled by MOD Devices\n(*) 'Other product names modeled in this software are trademarks of their respective companies that do not endorse and are not associated or affiliated with MOD.\nDigiTech Whammy\u00a9 is a trademark or trade name of another manufacturer and was used merely to identify the product whose sound was reviewed in the creation of this product. All other trademarks are the property of their respective holders.",
     "commentTruncated": true,
     "license": "GPL-1.0-or-later",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-pitchshifter",
     "version": null
   },
@@ -8210,7 +8210,7 @@
     "comment": "The SwitchBox 1-2 allows you to route a mono audio signal to one of the two mono outputs.\nSwitch the routing on the fly by mapping the channel control.\n\nThere is also a stereo version available of this plugin.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.1"
   },
@@ -8224,7 +8224,7 @@
     "comment": "The SwitchBox 1-2 STEREO allows you to route a stereo signal to one of the two stereo outputs. Switch the routing on the fly by mapping the channel control.\n\nThere is also a mono version available of this plugin.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.1"
   },
@@ -8238,7 +8238,7 @@
     "comment": "The SwitchBox 2-1 allows you to route one of the two inputs to a single output. Switch the routing on the fly by mapping the channel control.\n\nThere is also a stereo version available of this plugin.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.1"
   },
@@ -8252,7 +8252,7 @@
     "comment": "The SwitchBox 2-1 STEREO allows you to route one of the two stereo inputs to the stereo output.\nSwitch the routing on the fly by mapping the channel control.\n\nThere is also a mono version available of this plugin.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.1"
   },
@@ -8266,7 +8266,7 @@
     "comment": "The Switch Trigger gets one audio stream as input and chooses one of four outputs\nto route the audio. The output channel can be selected by triggering the corresponding\ncontrol.\n\nThe switch trigger was designed to use the MOD on stage. By addressing each control to a\nfootswitch, the musician can quickly access a desired chain of effects.",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.1"
   },
@@ -8280,7 +8280,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-only",
-    "maintainer": "TAL (Patrick Kunz)",
+    "maintainer": "Patrick Kunz (TAL)",
     "source": "https://github.com/DISTRHO/DISTRHO-Ports",
     "version": null
   },
@@ -8294,7 +8294,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-only",
-    "maintainer": "TAL (Patrick Kunz)",
+    "maintainer": "Patrick Kunz (TAL)",
     "source": "https://github.com/DISTRHO/DISTRHO-Ports",
     "version": null
   },
@@ -8308,7 +8308,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-only",
-    "maintainer": "TAL (Patrick Kunz)",
+    "maintainer": "Patrick Kunz (TAL)",
     "source": "https://github.com/DISTRHO/DISTRHO-Ports",
     "version": null
   },
@@ -8322,7 +8322,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-only",
-    "maintainer": "TAL (Patrick Kunz)",
+    "maintainer": "Patrick Kunz (TAL)",
     "source": "https://github.com/DISTRHO/DISTRHO-Ports",
     "version": null
   },
@@ -8336,7 +8336,7 @@
     "comment": "TAL-Reverb-II is a super diffuse and lush reverb effect with a fast build up time. Ideal for ambient reverb sounds.\n\nThis is a direct port of the desktop plugin.\n\nFeatures:\nModeled by TAL-Togu Audio Line\n(*) \"Other product names modeled in the software trademarks of their respective companies that do not endorse and are not associated or affiliated with MOD. TAL-Reverb-II is a trademark or trade name of another manufacturer and was used merely to identify the product whose sound was reviewed in the creation of the product. All other trademarks are the property of their respective holders.\"",
     "commentTruncated": true,
     "license": "GPL-2.0-only",
-    "maintainer": "TAL",
+    "maintainer": "Patrick Kunz (TAL)",
     "source": "https://github.com/DISTRHO/DISTRHO-Ports",
     "version": null
   },
@@ -8350,7 +8350,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-only",
-    "maintainer": "TAL (Patrick Kunz)",
+    "maintainer": "Patrick Kunz (TAL)",
     "source": "https://github.com/DISTRHO/DISTRHO-Ports",
     "version": null
   },
@@ -8364,7 +8364,7 @@
     "comment": null,
     "commentTruncated": false,
     "license": "GPL-2.0-only",
-    "maintainer": "TAL (Patrick Kunz)",
+    "maintainer": "Patrick Kunz (TAL)",
     "source": "https://github.com/DISTRHO/DISTRHO-Ports",
     "version": null
   },
@@ -8842,7 +8842,7 @@
     "comment": "The ToggleSwitch enables the output depending on the button state.\n\nFeatures:\nModeled by MOD Devices",
     "commentTruncated": true,
     "license": "GPL-2.0",
-    "maintainer": "MOD Team",
+    "maintainer": "MOD",
     "source": "https://github.com/mod-audio/mod-utilities",
     "version": "1.1"
   },
@@ -9019,7 +9019,7 @@
     "comment": "The WOW tries to imitate the effect we know from tape players called wow and flutter.",
     "commentTruncated": false,
     "license": null,
-    "maintainer": "Jacube (Battery-not-included)",
+    "maintainer": "Jacube",
     "source": null,
     "version": "0.0"
   },
