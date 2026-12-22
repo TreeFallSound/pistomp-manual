@@ -71,15 +71,15 @@ None of these plugins will fool anyone who owns the original optical-bias Fender
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| rkr OpticalTrem | Ryan Billing / Josep Andreu | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| Gx Tube Tremolo | Guitarix team | ISC | [github.com/brummer10/guitarix](https://github.com/brummer10/guitarix) |
-| GxTremolo | Guitarix team (vactrol model by Transmogrifox) | ISC | [github.com/brummer10/guitarix](https://github.com/brummer10/guitarix) |
-| TAP Tremolo | Tom Szilagyi | GPL-2.0 | [tap-plugins.sig7.se](https://tomscii.sig7.se/tap-plugins/) |
-| Calf Pulsator | Markus Schmidt / Calf Studio Gear | LGPL-2.1+ | [calf-studio-gear.org](https://calf-studio-gear.org/) |
-| dRowAudio Tremolo | dRowAudio | unspecified | [drowaudio.co.uk](http://www.drowaudio.co.uk/) |
-| Gx Switched Tremolo | Guitarix team | ISC | [github.com/brummer10/guitarix](https://github.com/brummer10/guitarix) |
-| rkr VaryBand | Nasca Octavian Paul / Josep Andreu | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| rkr Pan | Josep Andreu | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| rkr Ring | Josep Andreu (from Steve Harris swh-plugins) | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| the infamous power cut | Spencer Jackson | GPL-2.0 | [github.com/ssj71/infamousPlugins](https://github.com/ssj71/infamousPlugins) |
-| GxRedeye Vibro Chump | Guitarix team | ISC | [github.com/brummer10/guitarix](https://github.com/brummer10/guitarix) |
+| rkr OpticalTrem | Ryan Billing / Josep Andreu | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| Gx Tube Tremolo | Guitarix team | GPL-2.0-or-later | [github.com/brummer10/guitarix](https://github.com/brummer10/guitarix) |
+| GxTremolo | Guitarix team (vactrol model by Transmogrifox) | GPL-2.0-or-later | [github.com/brummer10/guitarix](https://github.com/brummer10/guitarix) |
+| TAP Tremolo | Tom Szilagyi | GPL-2.0-or-later | [tap-plugins.sig7.se](https://tomscii.sig7.se/tap-plugins/) |
+| Calf Pulsator | Markus Schmidt / Calf Studio Gear | LGPL-2.0-or-later AND GPL-2.0-or-later | [calf-studio-gear.org](https://calf-studio-gear.org/) |
+| dRowAudio Tremolo | dRowAudio | None stated | [drowaudio.co.uk](http://www.drowaudio.co.uk/) |
+| Gx Switched Tremolo | Guitarix team | GPL-2.0-or-later | [github.com/brummer10/guitarix](https://github.com/brummer10/guitarix) |
+| rkr VaryBand | Nasca Octavian Paul / Josep Andreu | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| rkr Pan | Josep Andreu | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| rkr Ring | Josep Andreu (from Steve Harris swh-plugins) | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| the infamous power cut | Spencer Jackson | GPL-2.0-or-later | [github.com/ssj71/infamousPlugins](https://github.com/ssj71/infamousPlugins) |
+| GxRedeye Vibro Chump | Guitarix team | GPL-2.0-or-later | [github.com/brummer10/guitarix](https://github.com/brummer10/guitarix) |

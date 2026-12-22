@@ -55,11 +55,11 @@ New to loading plugins? See [Plugins & Effects]({{ '/using/plugins/' | url }}) f
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| Dexed | dcoredump, after Pascal Gauthier's Dexed | Apache 2.0 | [github.com/dcoredump/dexed.lv2](https://github.com/dcoredump/dexed.lv2) |
-| setBfree | Robin Gareus | GPL | [github.com/pantherb/setBfree](https://github.com/pantherb/setBfree) |
-| setBfree Whirl Speaker | Robin Gareus | GPL | [github.com/pantherb/setBfree](https://github.com/pantherb/setBfree) |
-| FluidGM | falkTX (soundfont by Frank Wen) | LGPL | [github.com/falkTX/FluidPlug](https://github.com/falkTX/FluidPlug) |
-| AirFont320 | falkTX | LGPL | [github.com/falkTX/FluidPlug](https://github.com/falkTX/FluidPlug) |
-| Nekobi | Sean Bolton, falkTX | GPL v2+ | [github.com/DISTRHO/DPF-Plugins](https://github.com/DISTRHO/DPF-Plugins) |
-| MDA ePiano | Paul Kellett (MDA), MOD port | GPL | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
-| Crypt | Vitling (David Whiting) | GPL-3.0 | [github.com/vitling/crypt](https://github.com/vitling/crypt) |
+| Dexed | dcoredump, after Pascal Gauthier's Dexed | GPL-3.0-or-later | [github.com/dcoredump/dexed.lv2](https://github.com/dcoredump/dexed.lv2) |
+| setBfree | Robin Gareus | GPL-2.0-or-later | [github.com/pantherb/setBfree](https://github.com/pantherb/setBfree) |
+| setBfree Whirl Speaker | Robin Gareus | GPL-2.0-or-later | [github.com/pantherb/setBfree](https://github.com/pantherb/setBfree) |
+| FluidGM | falkTX (soundfont by Frank Wen) | LGPL-2.0-or-later; soundfont MIT | [github.com/falkTX/FluidPlug](https://github.com/falkTX/FluidPlug) |
+| AirFont320 | falkTX (soundfont by Milton Paredes) | LGPL-2.0-or-later; soundfont GPL-2.0-or-later | [github.com/falkTX/FluidPlug](https://github.com/falkTX/FluidPlug) |
+| Nekobi | Sean Bolton, falkTX | GPL-2.0-or-later | [github.com/DISTRHO/DPF-Plugins](https://github.com/DISTRHO/DPF-Plugins) |
+| MDA ePiano | Paul Kellett (MDA), MOD port | GPL-3.0-or-later | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
+| Crypt | Vitling (David Whiting) | GPL-3.0-or-later | [github.com/vitling/crypt](https://github.com/vitling/crypt) |

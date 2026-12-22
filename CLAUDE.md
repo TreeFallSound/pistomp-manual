@@ -53,18 +53,17 @@ All prose must follow ASD-STE100 Simplified Technical English.
 These files are **LARGE**, so never read them directly: it will interfere with your ability to process the information. Instead, form questions and ask them using jq or python. The data we have:
 
 - a list of all plugins that ship with the pi-Stomp enosystem is in `src/_data/plugins.json`
-  - `scripts/build_plugin_index.py` re-builds `src/_data/plugins.json`
+  - `scripts/build_plugin_index.py` re-builds it from the extracted `lv2plugins.tar.gz` and a copy of the pedal's `/usr/lib/lv2`; run it with `--help`
 - `src/_data/pluginsSeen.json` maps plugin URI to pedalboard occurrence count (from TreeFallSound/pi-stomp-pedalboards and sastraxi/dot-pedalboards)
-- `src/_data/plugins-source.json` caches upstream source repos, keyed by the same `uri` as `plugins.json`. Add an entry whenever research turns one up and you have verified it resolves (`git ls-remote`).A plugin's homepage (e.g. guitarix.sourceforge.net) is not its source repo.
-  - Copy `uri`, `bundle`, and `name` verbatim out of `plugins.json`; never retype or reconstruct them. URIs differ from what you would guess (`gx_compressor#_compressor`, not `#compressor`; `System-NoiseGate`, not `NoiseGate`; `http://` where you would expect `https://`). A mistyped `uri` silently fails to join and is worse than a missing entry.
-  - After writing, assert every `uri` exists in `plugins.json` and that no `uri` repeats.
-- Three bundle pairs ship the same plugin URIs from two different builds: `rkr.lv2`/`rkr-labs.lv2`, `invada.lv2`/`invada-labs.lv2`, `fomp.lv2`/`fomp-labs.lv2`. **The device loads the `-labs` build.** Research those sources; pull screenshots and control ranges from them. lilv resolves duplicate URIs by highest `lv2:minorVersion.microVersion`, these pairs tie, so it falls through to scan order; the index script mirrors that and agrees, since `-` sorts before `.`.
+- **Author, license and source repo for every plugin live in `../pi-gen-pistomp/licenses/lv2-sources.json`**, keyed by bundle. `plugins.json` copies them. To correct one or add a source, open a PR there, then rebuild `plugins.json`. Never edit those fields here. The License column in an editorial's table must match `plugins.json`.
+  - A plugin's own metadata is not evidence of its license: every Guitarix plugin says ISC, but the source is GPL.
+- The device loads only the plugins that a bundle's `manifest.ttl` lists. Three bundle pairs split one plugin set between them: `rkr.lv2`/`rkr-labs.lv2`, `invada.lv2`/`invada-labs.lv2`, `fomp.lv2`/`fomp-labs.lv2`. Take the bundle from `plugins.json`; do not assume `-labs`.
 - Research docs live in `research/` and are the basis for our editorials (we edit them down)
 - Plugin screenshots are fetched from `http://pistomp.local/effect/image/screenshot.png?uri=<encoded-URI>`.
 
 # Researching pedals
 
-Pedal research should go in a numbered research markdown in `research/`. Remember to update `plugins-source.json` if necessary.
+Pedal research should go in a numbered research markdown in `research/`. If it turns up a source repo or a license, update `lv2-sources.json` (see above).
 
 - **Enumerate candidates from `plugins.json` before ranking any.** Research docs have missed plugins that were named after the very pedal under study. Filter by category, then diff the candidate list against what the doc actually introspected.
 - **Read the source; don't trust the name.** `GxSD1` does not model the SD-1's asymmetric clipping. Bundle names, `doap:name`, and the pedal being modeled are three different things, and guitarix's internal module names (`gx_mxrdist`) differ from its shipped bundle names (`gx_DistortionPlus.lv2`).

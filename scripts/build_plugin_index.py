@@ -3,17 +3,25 @@
 # requires-python = ">=3.11"
 # dependencies = ["rdflib"]
 # ///
-"""Walk an extracted LV2 plugin directory and emit src/_data/plugins.json
+"""Walk extracted LV2 plugin directories and emit src/_data/plugins.json
 for the Eleventy-built plugin index table.
 
-Usage: scripts/build_plugin_index.py [path-to-lv2-dir]
-Defaults to ~/lv2.
+Usage: scripts/build_plugin_index.py [--pi-gen DIR] [LV2_DIR...]
+
+LV2_DIR defaults to ~/lv2. Give the directories in the device's LV2_PATH order:
+the extracted lv2plugins.tar.gz, then a copy of the pedal's /usr/lib/lv2.
+
+Author, license and source come from a pi-gen-pistomp checkout (default
+../pi-gen-pistomp): licenses/lv2-sources.json for the tarball, and
+debian/copyright for the plugins it packages.
 """
 
+import argparse
 import glob
 import json
 import math
 import os
+import re
 import sys
 
 import rdflib
@@ -21,29 +29,11 @@ from rdflib.namespace import RDF
 
 LV2 = "http://lv2plug.in/ns/lv2core#"
 DOAP = "http://usefulinc.com/ns/doap#"
-FOAF = "http://xmlns.com/foaf/0.1/"
 RDFS_COMMENT = "http://www.w3.org/2000/01/rdf-schema#comment"
 LV2_PLUGIN = rdflib.URIRef(LV2 + "Plugin")
 
-# Best-effort mapping from license URIs/strings found in the wild to a short label.
-LICENSE_MAP = {
-    "gpl-3.0": "GPL-3.0",
-    "gpl3": "GPL-3.0",
-    "gpl-2.0": "GPL-2.0",
-    "gpl2": "GPL-2.0",
-    "gpl": "GPL",
-    "lgpl-3.0": "LGPL-3.0",
-    "lgpl-2.1": "LGPL-2.1",
-    "lgpl": "LGPL",
-    "isc": "ISC",
-    "mit": "MIT",
-    "bsd": "BSD",
-    "artistic-2.0": "Artistic-2.0",
-    "mpl-2.0": "MPL-2.0",
-    "apache-2.0": "Apache-2.0",
-    "cc0": "CC0",
-    "cc-by-sa": "CC-BY-SA",
-}
+# Packaged bundles that lv2plugins.tar.gz does not contain.
+PACKAGED_ONLY = {"sfizz.lv2": "sfizz-pistomp"}
 
 
 # Rough estimate of how many visual rows a comment will wrap to in the
@@ -62,10 +52,39 @@ def estimate_wrapped_lines(text: str, chars_per_line: int = CHARS_PER_LINE_ESTIM
     return lines
 
 
-def friendly_license(raw: str) -> str:
-    key = raw.rstrip("/").rsplit("/", 1)[-1].lower()
-    key = key.replace(".html", "").replace(".txt", "")
-    return LICENSE_MAP.get(key, raw)
+def package_facts(copyright_file: str) -> dict:
+    """The license, source and copyright holders a package states for itself."""
+    with open(copyright_file) as f:
+        paragraphs = f.read().split("\n\n")
+    field = lambda text, name: re.search(rf"^{name}: *(.+)$", text, re.M)[1]
+    main = next(p for p in paragraphs if re.search(r"^Files: \*$", p, re.M))
+    license_id = field(main, "License")
+    if license_id.startswith(("GPL", "LGPL", "AGPL")):
+        number = re.search(r"-(\d)(\.\d)?", license_id)
+        version = f"{number[1]}{number[2] or '.0'}"
+        suffix = "or-later" if license_id.endswith("+") else "only"
+        license_id = f"{license_id.split('-')[0]}-{version}-{suffix}"
+    return {
+        "license": license_id,
+        "source": field(paragraphs[0], "Source"),
+        "author": re.sub(r"^[\d, -]+", "", field(main, "Copyright")).split(" <")[0],
+    }
+
+
+def load_facts(pi_gen: str) -> dict[str, dict]:
+    """Author, license and source for each bundle."""
+    with open(os.path.join(pi_gen, "licenses", "lv2-sources.json")) as f:
+        data = json.load(f)
+    facts = {
+        bundle: {"license": s["license"], "source": s["source"], "author": s["author"]}
+        for s in data["sources"]
+        for bundle in s["bundles"]
+    }
+    for bundle, package in {**data["packaged"], **PACKAGED_ONLY}.items():
+        facts[bundle] = package_facts(
+            os.path.join(pi_gen, "debpkgs", package, "debian", "copyright")
+        )
+    return facts
 
 
 def load_graph(bundle_dir: str) -> rdflib.Graph:
@@ -78,13 +97,15 @@ def load_graph(bundle_dir: str) -> rdflib.Graph:
     return g
 
 
-def plugin_subjects(g: rdflib.Graph):
-    subjects = set(g.subjects(RDF.type, LV2_PLUGIN))
-    if not subjects:
-        for s, _, o in g.triples((None, RDF.type, None)):
-            if "Plugin" in str(o):
-                subjects.add(s)
-    return subjects
+def plugin_subjects(bundle_dir: str):
+    # lilv loads only what the manifest lists. Some bundles describe more
+    # plugins than that, and the device does not load those.
+    g = rdflib.Graph()
+    try:
+        g.parse(os.path.join(bundle_dir, "manifest.ttl"), format="turtle")
+    except FileNotFoundError:
+        return set()
+    return set(g.subjects(RDF.type, LV2_PLUGIN))
 
 
 def first(g, s, pred):
@@ -93,7 +114,7 @@ def first(g, s, pred):
     return None
 
 
-def extract_one(g, subject, dirname):
+def extract_one(g, subject, dirname, facts):
     name = first(g, subject, DOAP + "name")
     comment = first(g, subject, RDFS_COMMENT)
 
@@ -104,15 +125,6 @@ def extract_one(g, subject, dirname):
             if "lv2core#" in str(o) and str(o) != LV2 + "Plugin"
         }
     )
-
-    license_node = first(g, subject, DOAP + "license")
-    license_label = friendly_license(str(license_node)) if license_node else None
-
-    maintainer_label = None
-    maintainer_node = first(g, subject, DOAP + "maintainer")
-    if maintainer_node is not None:
-        maintainer_label = first(g, maintainer_node, FOAF + "name")
-        maintainer_label = str(maintainer_label) if maintainer_label else None
 
     minor = first(g, subject, LV2 + "minorVersion")
     micro = first(g, subject, LV2 + "microVersion")
@@ -135,40 +147,51 @@ def extract_one(g, subject, dirname):
         "categories": categories,
         "comment": comment_text,
         "commentTruncated": comment_truncated,
-        "license": license_label,
-        "maintainer": maintainer_label,
+        "license": None if facts["license"] == "NOASSERTION" else facts["license"],
+        "maintainer": facts["author"],
+        "source": facts["source"],
         "version": version,
         "_version_key": version_key,
     }
 
 
-def extract(bundle_dir: str, dirname: str):
+def extract(bundle_dir: str, dirname: str, facts: dict[str, dict]):
+    subjects = plugin_subjects(bundle_dir)
+    if not subjects or dirname not in facts:
+        return subjects, []
     g = load_graph(bundle_dir)
-    subjects = plugin_subjects(g)
-    if not subjects:
-        return None
-    return [extract_one(g, s, dirname) for s in sorted(subjects, key=str)]
+    return subjects, [
+        extract_one(g, s, dirname, facts[dirname]) for s in sorted(subjects, key=str)
+    ]
 
 
 def main():
-    lv2_dir = os.path.expanduser(sys.argv[1] if len(sys.argv) > 1 else "~/lv2")
-    if not os.path.isdir(lv2_dir):
-        print(f"error: {lv2_dir} is not a directory", file=sys.stderr)
-        sys.exit(1)
+    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("lv2_dirs", nargs="*", metavar="LV2_DIR", default=["~/lv2"])
+    parser.add_argument("--pi-gen", default=os.path.join(repo_root, "..", "pi-gen-pistomp"))
+    args = parser.parse_args()
+    lv2_dirs = [os.path.expanduser(d) for d in args.lv2_dirs]
+    for lv2_dir in lv2_dirs:
+        if not os.path.isdir(lv2_dir):
+            sys.exit(f"error: {lv2_dir} is not a directory")
+    facts = load_facts(os.path.expanduser(args.pi_gen))
 
-    # Several bundles ship the same plugin URI from different builds (rkr.lv2 vs
-    # rkr-labs.lv2, and gxwah.lv2 vs gxautowah.lv2). Resolve them the way lilv
-    # does in lilv_world_compare_versions: the highest lv2:minorVersion.microVersion
-    # wins, and on a tie the first bundle scanned wins. The device loads the
-    # -labs build of each pair, and "-" (0x2D) sorts before "." (0x2E), so our
-    # lexicographic scan picks the same one. Ties are still reported below.
+    # When two bundles list the same plugin URI, resolve it the way lilv does in
+    # lilv_world_compare_versions: the highest lv2:minorVersion.microVersion
+    # wins, and on a tie the first bundle scanned wins. Reported below.
     by_uri: dict[str, dict] = {}
     collisions: list[str] = []
-    for dirname in sorted(os.listdir(lv2_dir)):
-        bundle_dir = os.path.join(lv2_dir, dirname)
+    unlisted: list[str] = []
+    # A packaged bundle replaces the tarball's copy of the same name.
+    bundle_dirs = {name: os.path.join(d, name) for d in lv2_dirs for name in os.listdir(d)}
+    for dirname, bundle_dir in sorted(bundle_dirs.items()):
         if not os.path.isdir(bundle_dir):
             continue
-        for entry in extract(bundle_dir, dirname) or []:
+        subjects, entries = extract(bundle_dir, dirname, facts)
+        if len(entries) < len(subjects):
+            unlisted.append(dirname)
+        for entry in entries:
             kept = by_uri.get(entry["uri"])
             if kept is None:
                 by_uri[entry["uri"]] = entry
@@ -195,7 +218,9 @@ def main():
         )
         print("\n".join(collisions), file=sys.stderr)
 
-    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    if unlisted:
+        sys.exit(f"error: no license data in pi-gen-pistomp for: {', '.join(unlisted)}")
+
     out_path = os.path.join(repo_root, "src", "_data", "plugins.json")
     with open(out_path, "w") as f:
         json.dump(plugins, f, indent=2)

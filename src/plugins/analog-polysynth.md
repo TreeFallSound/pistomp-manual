@@ -57,11 +57,11 @@ Two near-misses on scope: **Calf Monosynth** is monophonic by design, and **MDA 
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| Obxd | Filatov Vadim (2DaT / Datsounds) | GPL | [github.com/2DaT/Obxd](https://github.com/2DaT/Obxd) |
-| amsynth | Nick Dowell | GPL | [amsynth.github.io](https://amsynth.github.io) |
-| Helm | Matt Tytel | GPL-3.0 | [tytel.org/helm](https://tytel.org/helm) |
-| Noise Maker - ME | Patrick Kunz (TAL), ported by MOD Devices | GPL | [tal-software.com](https://tal-software.com) |
+| Obxd | Filatov Vadim (2DaT / Datsounds) | GPL-2.0-only | [github.com/2DaT/Obxd](https://github.com/2DaT/Obxd) |
+| amsynth | Nick Dowell | GPL-2.0-or-later | [amsynth.github.io](https://amsynth.github.io) |
+| Helm | Matt Tytel | GPL-3.0-or-later | [tytel.org/helm](https://tytel.org/helm) |
+| Noise Maker - ME | Patrick Kunz (TAL), ported by MOD Devices | GPL-2.0-only | [tal-software.com](https://tal-software.com) |
 | Triceratops | Nick Bailey | GPL-3.0 | [github.com/thunderox/triceratops](https://github.com/thunderox/triceratops) |
-| Wolpertinger | Johannes Kroll | GPL | [github.com/kroll-j/wolpertinger](https://github.com/kroll-j/wolpertinger) |
-| Calf Monosynth | Krzysztof Foltman | LGPL | [calf-studio-gear.org](https://calf-studio-gear.org) |
-| MDA JX10 | Paul Kellett, ported by MOD Devices | GPL | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
+| Wolpertinger | Johannes Kroll | GPL-2.0-or-later | [github.com/kroll-j/wolpertinger](https://github.com/kroll-j/wolpertinger) |
+| Calf Monosynth | Krzysztof Foltman | LGPL-2.0-or-later AND GPL-2.0-or-later | [calf-studio-gear.org](https://calf-studio-gear.org) |
+| MDA JX10 | Paul Kellett, ported by MOD Devices | GPL-3.0-or-later | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |

@@ -51,10 +51,10 @@ New to loading plugins? See [Plugins & Effects]({{ '/using/plugins/' | url }}) f
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| Fuzz Face FM | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Fuzz Face JH-2 | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| GxKnightFuzz | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| GxFz1s | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Big Muff | MOD Team | GPL | [moddevices.com](http://moddevices.com) |
-| Muff | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Freakclip | Pjotr Lasschuit | GPL | [github.com/pjotrompet](https://github.com/pjotrompet) |
+| Fuzz Face FM | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Fuzz Face JH-2 | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxKnightFuzz | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxFz1s | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Big Muff | MOD Team | GPL-3.0 | [moddevices.com](http://moddevices.com) |
+| Muff | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Freakclip | Pjotr Lasschuit | GPL-2.0 | [github.com/pjotrompet](https://github.com/pjotrompet) |

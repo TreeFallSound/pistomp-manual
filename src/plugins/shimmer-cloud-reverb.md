@@ -55,10 +55,10 @@ Chain it after Shimmizita for the full shimmer+cloud wall-of-sound. Note that th
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| Shimmizita | Guitarix team | GPL | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Shimmizita | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
 | TheCloud | sensorium | GPL-3.0 | [github.com/sensorium/sensorium-plugins](https://github.com/sensorium/sensorium-plugins) |
-| Dragonfly Hall Reverb | Michael Willis, Rob vd Berg | GPL-3.0 | [michaelwillis.github.io/dragonfly-reverb](https://michaelwillis.github.io/dragonfly-reverb) |
-| Dragonfly Plate Reverb | Michael Willis | GPL-3.0 | [michaelwillis.github.io/dragonfly-reverb](https://michaelwillis.github.io/dragonfly-reverb) |
-| GxZita_rev1-Stereo | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Dragonfly Hall Reverb | Michael Willis, Rob vd Berg | GPL-3.0-or-later | [michaelwillis.github.io/dragonfly-reverb](https://michaelwillis.github.io/dragonfly-reverb) |
+| Dragonfly Plate Reverb | Michael Willis | GPL-3.0-or-later | [michaelwillis.github.io/dragonfly-reverb](https://michaelwillis.github.io/dragonfly-reverb) |
+| GxZita_rev1-Stereo | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
 | Galactic | Chris Johnson (Airwindows), port by Hannes Braun | MIT | [hannesbraun.net](https://hannesbraun.net) |
 | PocketVerbs | Chris Johnson (Airwindows), port by Hannes Braun | MIT | [hannesbraun.net](https://hannesbraun.net) |
