@@ -44,11 +44,11 @@ Plug in the 27W USB-C power supply. First boot takes a minute or two — subsequ
 
 ## Adjust input gain
 
-If the audio sounds distorted (in a bad way) or the input clipping LEDs turn yellow or red with normal playing:
+If the audio sounds distorted (in a bad way) or the input clipping LEDs turn red with normal playing:
 
 1. Rotate the Navigation encoder to highlight the Audio toolbar icon (top right)
 2. Click to open the Audio menu
-3. Select **Input Gain** and turn it down until loud strums no longer clip
+3. Select **Input Gain** and turn it down until loud strums no longer clip. If they still clip at −5 dB, turn down your instrument instead
 
 ## Make music
 

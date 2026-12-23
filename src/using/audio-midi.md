@@ -9,7 +9,7 @@ eleventyNavigation:
 
 # Audio & MIDI Menu
 
-Everything that applies to the whole device rather than to one plugin lives here: input gain, output volume, the global EQ, the clock source, and VU calibration. These settings sit outside your pedalboards, so they persist when you load a different board.
+Everything that applies to the whole device rather than to one plugin lives here: input gain, output volume, the global EQ, and the clock source. These settings sit outside your pedalboards, so they persist when you load a different board.
 
 Open it from the **Audio & MIDI** icon in the LCD toolbar.
 
@@ -20,7 +20,7 @@ Open it from the **Audio & MIDI** icon in the LCD toolbar.
 
 While in the menu, Tweak2/3 control your pi-Stomp's input gain and output volume, respectively.
 
-* Input Gain sets how hot your instrument hits the converter. Set it by playing your loudest passage and backing off until the clipping LEDs stay out of the red.
+* Input Gain sets how hot your instrument hits the converter. Play your loudest passage and turn it down until the input LEDs stay out of the red. Red means the input clipped. Yellow means it came within 2 dB. Below −5 dB, Input Gain does not prevent clipping: turn down your instrument instead.
 
 * Output Volume is the level going to the amp or front-of-house, and is almost always available via the Tweak3/Vol control on your pi-Stomp.
 
@@ -40,7 +40,7 @@ The iQAudioCodec's DAC has a built-in 5 band graphic equalizer you can use to af
 | H-Mid | Band-pass | 2596 Hz |
 | High | High shelf | 9560 Hz |
 
-Gain runs from −10.5 dB to +12 dB in 1.5 dB steps. Note that the frequencies are not user-editable and move with the sample rate; the table above is for 48 kHz. At 88.2 and 96 kHz, the EQ is unavailable due to hardware limitations.
+Gain runs from −10.5 dB to +12 dB in 1.5 dB steps. The EQ is level with every band at +9 dB. With every band at 0 dB, the output is 12 dB quieter. Note that the frequencies are not user-editable and move with the sample rate; the table above is for 48 kHz. At 88.2 and 96 kHz, the EQ is unavailable due to hardware limitations.
 
 Sound cards without the iQAudioCodec have no DAC EQ. On those cards, and at the sample rates that the codec does not support, the Equalizer row stays on the screen with an **[N/A]** badge. The bands are greyed out, and the NAV encoder goes past them. All the other controls in the menu operate as usual.
 
@@ -57,7 +57,3 @@ Sets what the device's tempo follows. See [MIDI Implementation]({{ '/using/midi-
 | **MIDI Clock Slave** | The pi-Stomp follows incoming MIDI clock |
 
 MOD-UI owns the authoritative transport state; the LCD mirrors it, so a change made in either place shows up in the other.
-
-## VU calibration
-
-Sets the reference the level meters are drawn against, so the on-screen metering matches what your converter is actually doing.
