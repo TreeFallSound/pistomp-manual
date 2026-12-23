@@ -123,19 +123,19 @@ For shimmer / cloud / ambient reverbs (Shimmizita, TheCloud, Dragonfly Hall/Plat
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| MVerb | Martin Eastwood (DPF port by falkTX) | GPL-3.0 | [github.com/DISTRHO/MVerb](https://github.com/DISTRHO/MVerb) |
-| C\* Plate / PlateX2 | Tim Goetze | GPL-3.0 | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
-| TAP Reverberator | Tom Szilagyi | GPL-2.0 | [tap-plugins.sourceforge.net](http://tap-plugins.sourceforge.net/index.html) |
-| Roomy | Harry van Haaren | GPL-2.0 | [openavproductions.com/artyfx](http://openavproductions.com/artyfx/) |
-| MDA Ambience | Paul Kellett (LV2 port by David Robillard) | GPL-3.0 | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
-| DIE Reverb | Fredrik Kilander, Robin Gareus, Will Panther, Damien Zammit | GPL-2.0 | [github.com/DISTRHO/DIE-Plugins](https://github.com/DISTRHO/DIE-Plugins) |
-| rkr Reverb | Josep Andreu after Nasca Octavian Paul | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| GxReverb-Stereo | Guitarix team | ISC | [guitarix.sourceforge.net](http://www.guitarix.org/) |
-| ZynReverb | Nasca Octavian Paul (ZynAddSubFX) | GPL-2.0 | [zynaddsubfx.sourceforge.net](https://zynaddsubfx.sourceforge.net) |
-| ZamVerb | Damien Zammit | GPL | [github.com/zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins) |
-| LSP IR Mono / Stereo | LSP project | LGPL | [lsp-plug.in](https://lsp-plug.in) |
-| x42 IR Convolver Mono / Stereo | Robin Gareus | GPL-2.0+ | [gareus.org](http://gareus.org/) |
-| Convolution Loader | mod.audio | (proprietary) | [mod.audio](https://mod.audio) |
-| TAL-Reverb-III | Patrick Kunz (DISTRHO port) | GPL-2.0+ | [github.com/DISTRHO/DISTRHO-Ports](https://github.com/DISTRHO/DISTRHO-Ports) |
-| Aether | Dougal Sanderson (CloudSeed LV2 port) | GPL-3.0 | [github.com/Dougal-s/Aether](https://github.com/Dougal-s/Aether) |
-| GVerb | Juhana Sadeharju (SWH LV2 port) | GPL-2.0 | [plugin.org.uk](http://plugin.org.uk/) |
+| MVerb | Martin Eastwood (DPF port by falkTX) | GPL-3.0-or-later | [github.com/DISTRHO/MVerb](https://github.com/DISTRHO/MVerb) |
+| C\* Plate / PlateX2 | Tim Goetze | GPL-3.0-or-later | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
+| TAP Reverberator | Tom Szilagyi | GPL-2.0-or-later | [tap-plugins.sourceforge.net](http://tap-plugins.sourceforge.net/index.html) |
+| Roomy | Harry van Haaren | GPL-2.0-or-later | [openavproductions.com/artyfx](http://openavproductions.com/artyfx/) |
+| MDA Ambience | Paul Kellett (LV2 port by David Robillard) | GPL-3.0-or-later | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
+| DIE Reverb | Fredrik Kilander, Robin Gareus, Will Panther, Damien Zammit | GPL-2.0-or-later | [github.com/DISTRHO/DIE-Plugins](https://github.com/DISTRHO/DIE-Plugins) |
+| rkr Reverb | Josep Andreu after Nasca Octavian Paul | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| GxReverb-Stereo | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://www.guitarix.org/) |
+| ZynReverb | Nasca Octavian Paul (ZynAddSubFX) | GPL-2.0-or-later | [zynaddsubfx.sourceforge.net](https://zynaddsubfx.sourceforge.net) |
+| ZamVerb | Damien Zammit | GPL-2.0-or-later | [github.com/zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins) |
+| LSP IR Mono / Stereo | LSP project | LGPL-3.0 | [lsp-plug.in](https://lsp-plug.in) |
+| x42 IR Convolver Mono / Stereo | Robin Gareus | GPL-3.0-or-later | [gareus.org](http://gareus.org/) |
+| Convolution Loader | mod.audio | ISC | [mod.audio](https://mod.audio) |
+| TAL-Reverb-III | Patrick Kunz (DISTRHO port) | GPL-2.0-only | [github.com/DISTRHO/DISTRHO-Ports](https://github.com/DISTRHO/DISTRHO-Ports) |
+| Aether | Dougal Stewart (CloudSeed LV2 port) | MIT | [github.com/Dougal-s/Aether](https://github.com/Dougal-s/Aether) |
+| GVerb | Juhana Sadeharju (SWH LV2 port) | GPL-3.0 | [plugin.org.uk](http://plugin.org.uk/) |

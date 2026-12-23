@@ -138,7 +138,7 @@ For binding an expression pedal to any of these, the procedure is the same as fo
 
 **mud** advertises "univibe-style modulation." It is a resonant bandpass swept by an LFO, which moves a peak rather than a set of notches. That makes it a wah, and a dirty, lo-fi, enjoyable one. It is not a vibe.
 
-**The Pilgrim** has two controls, `Filter Freq` and `Mix`, no rate and no depth. It is closed source and **declares no license anywhere in its bundle**, so we can't tell you what you're allowed to do with it or read what it does.
+**The Pilgrim** has two controls, `Filter Freq` and `Mix`, no rate and no depth. Its source is in [DISTRHO-Ports](https://github.com/DISTRHO/DISTRHO-Ports/tree/master/ports-juce5/arctican-pilgrim), but **neither the source nor the plugin states a license**, so we can't tell you what you're allowed to do with it.
 
 **MDA ThruZero** is a flanger. A flanger sweeps a delay line, which puts its notches at whole-number multiples of one frequency; a phaser sweeps an allpass chain, whose notches sit wherever the filter puts them. That difference is why a flanger sounds metallic and a phaser sounds hollow.
 
@@ -146,19 +146,19 @@ For binding an expression pedal to any of these, the procedure is the same as fo
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| rkr Vibe | Ryan Billing, Josep Andreu | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| rkr Analog Phaser | Ryan Billing | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| rkr Synthfilter | Ryan Billing | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| rkr AlienWah | Nasca Octavian Paul | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| Calf Phaser | Calf Studio Gear | LGPL | [calf-studio-gear.org](https://calf-studio-gear.org) |
-| C\* PhaserII | Tim Goetze | GPL | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
-| GxPhaser | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| ZynPhaser | ZynAddSubFX team | GPL-2.0 | [zynaddsubfx.sourceforge.net](http://zynaddsubfx.sourceforge.net) |
-| ZynAlienWah | ZynAddSubFX team | GPL-2.0 | [zynaddsubfx.sourceforge.net](http://zynaddsubfx.sourceforge.net) |
-| CS Phaser 1 | Fons Adriaensen, ported by David Robillard | GPL-2.0 | [gitlab.com/drobilla/fomp](https://gitlab.com/drobilla/fomp) |
-| CS Phaser 1 with LFO | Fons Adriaensen, ported by David Robillard | GPL-2.0 | [gitlab.com/drobilla/fomp](https://gitlab.com/drobilla/fomp) |
-| Invada Stereo Phaser | Invada | GPL — source no longer reachable | [invadarecords.com](http://invadarecords.com) |
-| Harmless | SHIRO | ISC | — |
+| rkr Vibe | Ryan Billing, Josep Andreu | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| rkr Analog Phaser | Ryan Billing | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| rkr Synthfilter | Ryan Billing | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| rkr AlienWah | Nasca Octavian Paul | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| Calf Phaser | Calf Studio Gear | LGPL-2.0-or-later AND GPL-2.0-or-later | [calf-studio-gear.org](https://calf-studio-gear.org) |
+| C\* PhaserII | Tim Goetze | GPL-3.0-or-later | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
+| GxPhaser | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| ZynPhaser | ZynAddSubFX team | GPL-2.0-or-later | [zynaddsubfx.sourceforge.net](http://zynaddsubfx.sourceforge.net) |
+| ZynAlienWah | ZynAddSubFX team | GPL-2.0-or-later | [zynaddsubfx.sourceforge.net](http://zynaddsubfx.sourceforge.net) |
+| CS Phaser 1 | Fons Adriaensen, ported by David Robillard | GPL-2.0-or-later | [gitlab.com/drobilla/fomp](https://gitlab.com/drobilla/fomp) |
+| CS Phaser 1 with LFO | Fons Adriaensen, ported by David Robillard | GPL-2.0-or-later | [gitlab.com/drobilla/fomp](https://gitlab.com/drobilla/fomp) |
+| Invada Stereo Phaser | Invada | GPL-2.0-or-later | [invadarecords.com](http://invadarecords.com) |
+| Harmless | SHIRO | GPL-3.0 | — |
 | mud | remaincalm.org | LGPL-3.0 | [remaincalm.org](https://remaincalm.org) |
-| MDA ThruZero | Paul Kellett | GPL | [mda.smartelectronix.com](http://mda.smartelectronix.com) |
-| The Pilgrim | Artican | **none declared** | [arcticanaudio.com](http://arcticanaudio.com) |
+| MDA ThruZero | Paul Kellett | GPL-3.0-or-later | [mda.smartelectronix.com](http://mda.smartelectronix.com) |
+| The Pilgrim | Artican | None stated | [arcticanaudio.com](http://arcticanaudio.com) |

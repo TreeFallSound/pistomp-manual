@@ -55,10 +55,10 @@ Loop 6 is the special one: it outputs the loop while replacing it with the input
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| SooperLooper | Jesse Chappell (DSP), MOD team (LV2 port) | GPL-2.0 | [essej.net/sooperlooper](http://essej.net/sooperlooper/oldplugin.html) |
-| SooperLooper 2x2 | Jesse Chappell, MOD team | GPL-2.0 | [github.com/mod-audio/sooperlooper-lv2-plugin](https://github.com/mod-audio/sooperlooper-lv2-plugin) |
-| ALO | Paul Sherwood | ISC | [github.com/devcurmudgeon/alo](https://github.com/devcurmudgeon/alo) |
-| Loopor | Stevie | ISC | [github.com/stevie67/loopor](https://github.com/stevie67/loopor) |
-| Audio File | falkTX | GPL-2.0+ | [github.com/falkTX/Carla](https://github.com/falkTX/Carla) |
-| Record-Mono/Stereo/Quad | brummer10 | GPL | [github.com/brummer10/screcord](https://github.com/brummer10/screcord) |
-| Neural Record | brummer10 | GPL | [github.com/brummer10/neuralrecord](https://github.com/brummer10/neuralrecord) |
+| SooperLooper | Jesse Chappell (DSP), MOD team (LV2 port) | GPL-2.0-or-later | [essej.net/sooperlooper](http://essej.net/sooperlooper/oldplugin.html) |
+| SooperLooper 2x2 | Jesse Chappell, MOD team | GPL-2.0-or-later | [github.com/mod-audio/sooperlooper-lv2-plugin](https://github.com/mod-audio/sooperlooper-lv2-plugin) |
+| ALO | Paul Sherwood | MIT | [github.com/devcurmudgeon/alo](https://github.com/devcurmudgeon/alo) |
+| Loopor | Stevie | MIT | [github.com/stevie67/loopor](https://github.com/stevie67/loopor) |
+| Audio File | falkTX | GPL-2.0-or-later | [github.com/falkTX/Carla](https://github.com/falkTX/Carla) |
+| Record-Mono/Stereo/Quad | brummer10 | GPL-2.0-or-later | [github.com/brummer10/screcord](https://github.com/brummer10/screcord) |
+| Neural Record | brummer10 | GPL-2.0-or-later | [github.com/brummer10/neuralrecord](https://github.com/brummer10/neuralrecord) |

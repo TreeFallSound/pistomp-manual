@@ -246,26 +246,26 @@ This is the character piece. It won't replace a transparent compressor or a stud
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| C\* Compress | Tim Goetze (CAPS) | GPL | [moddevices.com/plugins/caps](http://moddevices.com/plugins/caps/Compress) |
-| SC1 | Steve Harris | GPL | [plugin.org.uk](http://plugin.org.uk/swh-plugins/sc1) |
-| TAP Mono Dynamics | Tom Szilagyi | GPL-2.0 | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
-| ZamComp | Damien Zammit | GPL-2.0+ | [github.com/zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins) |
-| ZamCompX2 | Damien Zammit | GPL-2.0+ | [github.com/zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins) |
-| ZaMultiComp | Damien Zammit | GPL-2.0+ | [github.com/zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins) |
-| rkr Sustainer | Ryan Billing | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| rkr Compressor | Josep Andreu, Ryan Billing, after Kretz & Westerfeld | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| rkr Expander | Ryan Billing, Josep Andreu, after Steve Harris | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| rkr CompBand | Ryan Billing, Josep Andreu, Nasca Octavian Paul | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| GxCompressor | Albert Graef (guitarix) | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| GxMultiBandCompressor | Albert Graef (guitarix) | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Calf Mono Compressor | Calf Studio Gear | LGPL | [calf.sourceforge.net](http://calf.sourceforge.net) |
-| Molot Lite Mono | Vladislav Goncharov, Bernhard Rusch | GPL | [github.com/bernhardrusch/molot-lite-mono-lv2](https://github.com/bernhardrusch/molot-lite-mono-lv2) |
+| C\* Compress | Tim Goetze (CAPS) | GPL-3.0-or-later | [moddevices.com/plugins/caps](http://moddevices.com/plugins/caps/Compress) |
+| SC1 | Steve Harris | GPL-3.0 | [plugin.org.uk](http://plugin.org.uk/swh-plugins/sc1) |
+| TAP Mono Dynamics | Tom Szilagyi | GPL-2.0-or-later | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
+| ZamComp | Damien Zammit | GPL-2.0-or-later | [github.com/zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins) |
+| ZamCompX2 | Damien Zammit | GPL-2.0-or-later | [github.com/zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins) |
+| ZaMultiComp | Damien Zammit | GPL-2.0-or-later | [github.com/zamaudio/zam-plugins](https://github.com/zamaudio/zam-plugins) |
+| rkr Sustainer | Ryan Billing | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| rkr Compressor | Josep Andreu, Ryan Billing, after Kretz & Westerfeld | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| rkr Expander | Ryan Billing, Josep Andreu, after Steve Harris | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| rkr CompBand | Ryan Billing, Josep Andreu, Nasca Octavian Paul | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| GxCompressor | Albert Graef (guitarix) | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxMultiBandCompressor | Albert Graef (guitarix) | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Calf Mono Compressor | Calf Studio Gear | LGPL-2.0-or-later AND GPL-2.0-or-later | [calf.sourceforge.net](http://calf.sourceforge.net) |
+| Molot Lite Mono | Vladislav Goncharov, Bernhard Rusch | GPL-3.0-or-later | [github.com/bernhardrusch/molot-lite-mono-lv2](https://github.com/bernhardrusch/molot-lite-mono-lv2) |
 | Pressure5 | Chris Johnson (Airwindows), port by Hannes Braun | MIT | [hannesbraun.net](https://hannesbraun.net/ns/lv2/airwindows/pressure5) |
-| MDA Dynamics | Paul Kellett | GPL | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
-| MDA MultiBand | Paul Kellett | GPL | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
-| Compressor (MOD System) | Jan Janssen (VeJa / MOD Devices), DSP by Sean Connelly | ISC / MIT | [github.com/moddevices/mod-host](https://github.com/moddevices/mod-host) |
-| Compressor Advanced (MOD) | Jan Janssen (VeJa / MOD Devices), DSP by Sean Connelly | ISC / MIT | [github.com/moddevices/mod-host](https://github.com/moddevices/mod-host) |
-| DIE Compressor | Damien Zammit, Robin Gareus | GPL-2.0+ | [github.com/DISTRHO/DIE-Plugins](https://github.com/DISTRHO/DIE-Plugins) |
-| Invada Compressor | Fraser Stuart (Invada) | GPL-2.0 | [launchpad.net/invada-studio](https://launchpad.net/invada-studio) |
+| MDA Dynamics | Paul Kellett | GPL-3.0-or-later | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
+| MDA MultiBand | Paul Kellett | GPL-3.0-or-later | [github.com/moddevices/mda-lv2](https://github.com/moddevices/mda-lv2) |
+| Compressor (MOD System) | Jan Janssen (VeJa / MOD Devices), DSP by Sean Connelly | ISC | [github.com/moddevices/mod-host](https://github.com/moddevices/mod-host) |
+| Compressor Advanced (MOD) | Jan Janssen (VeJa / MOD Devices), DSP by Sean Connelly | ISC | [github.com/moddevices/mod-host](https://github.com/moddevices/mod-host) |
+| DIE Compressor | Damien Zammit, Robin Gareus | GPL-2.0-or-later | [github.com/DISTRHO/DIE-Plugins](https://github.com/DISTRHO/DIE-Plugins) |
+| Invada Compressor | Fraser Stuart (Invada) | GPL-2.0-or-later | [launchpad.net/invada-studio](https://launchpad.net/invada-studio) |
 
 The four rkr plugins are ports of the rakarrack guitar effects rack, and the dynamics code has three generations of authorship behind it. rkr Compressor and rkr CompBand descend from `artscompressor.cc` by Matthias Kretz and Stefan Westerfeld, reworked by Ryan Billing in 2009. rkr Expander is adapted from Steve Harris's swh-plugins noise gate. rkr Sustainer is Ryan Billing's own. LV2 port by Spencer Jackson.

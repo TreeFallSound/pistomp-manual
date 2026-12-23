@@ -36,7 +36,7 @@
   font-weight: 600;
 }
 
-/* Usage is the decision-relevant column; metadata columns (Maintainer/License/Version)
+/* Usage is the decision-relevant column; metadata columns (Author/License/Version)
    stay in the table but read as secondary. */
 #plugin-table .plugin-usage {
   font-variant-numeric: tabular-nums;
@@ -44,7 +44,7 @@
   white-space: nowrap;
 }
 
-#plugin-table td[data-label="Maintainer"],
+#plugin-table td[data-label="Author"],
 #plugin-table td[data-label="License"],
 #plugin-table td[data-label="Version"] {
   color: var(--color-text-muted);

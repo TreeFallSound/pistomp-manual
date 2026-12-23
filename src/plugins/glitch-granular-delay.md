@@ -49,10 +49,10 @@ New to loading plugins? See [Plugins & Effects]({{ '/using/plugins/' | url }}) f
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| Granulator | Mayank Sanganeria | GPL-2.0+ | [github.com/e7mac/faust-code](https://github.com/e7mac/faust-code) |
-| Mr. Freeze | Romain Hennequin | GPL-2.0+ | [github.com/romi1502/MrFreeze](https://github.com/romi1502/MrFreeze) |
-| Modulay | Nino de Wit | GPL-2.0+ | [github.com/ninodewit/SHIRO-Plugins](https://github.com/ninodewit/SHIRO-Plugins) |
-| the infamous bent delay | Spencer Jackson | GPL-2.0+ | [github.com/ssj71/infamousPlugins](https://github.com/ssj71/infamousPlugins) |
-| deteriorate | Aurelien Leblond | GPL-2.0+ | [github.com/blablack/deteriorate-lv2](https://github.com/blablack/deteriorate-lv2) |
-| MaBitcrush | DISTRHO team | GPL-2.0+ | [github.com/DISTRHO/DPF-Max-Gen](https://github.com/DISTRHO/DPF-Max-Gen) |
-| CycleShifter | Niall Moody / falkTX | GPL-2.0+ | [github.com/DISTRHO/ndc-Plugs](https://github.com/DISTRHO/ndc-Plugs) |
+| Granulator | Mayank Sanganeria | GPL-2.0 | [github.com/e7mac/faust-code](https://github.com/e7mac/faust-code) |
+| Mr. Freeze | Romain Hennequin | GPL-1.0-or-later | [github.com/romi1502/MrFreeze](https://github.com/romi1502/MrFreeze) |
+| Modulay | Nino de Wit | GPL-3.0 | [github.com/ninodewit/SHIRO-Plugins](https://github.com/ninodewit/SHIRO-Plugins) |
+| the infamous bent delay | Spencer Jackson | GPL-2.0-or-later | [github.com/ssj71/infamousPlugins](https://github.com/ssj71/infamousPlugins) |
+| deteriorate | Aurelien Leblond | GPL-3.0 | [github.com/blablack/deteriorate-lv2](https://github.com/blablack/deteriorate-lv2) |
+| MaBitcrush | DISTRHO team | LGPL-3.0 | [github.com/DISTRHO/DPF-Max-Gen](https://github.com/DISTRHO/DPF-Max-Gen) |
+| CycleShifter | Niall Moody / falkTX | MIT | [github.com/DISTRHO/ndc-Plugs](https://github.com/DISTRHO/ndc-Plugs) |
