@@ -60,70 +60,77 @@ The stock [backup]({{ '/maintenance/backup-restore/' | url }}) covers all of `/h
 
 ## Capturing your own models
 
-pi-Stomp v3.2.0 adds a NAM Capture panel accessible from the System Menu. This lets you record a reamp sweep of your amplifier or pedal and train a NAM model.
+The **Capture** tile in the System Menu opens NAM Capture. It plays a test signal through your pedal or amp and records the result. You then train a NAM model from the recording on a computer.
+
+This section describes the screen in versions after v3.4.2. Older versions show a different screen, where you set the In 2 gain yourself.
 
 ### What you need
 
-- An amplifier or pedal you want to profile
-- A cable from a pi-Stomp output to the amp or pedal input
+- The pedal or amp to capture. For an amp, you also need a load box or a microphone with a preamp.
+- A cable from **Out 2** to the input of the pedal or amp
+- A cable from the pedal, load box, or preamp to **In 2**
 
-You don't need to plug an instrument in — the capture drives the standardized reamp signal itself. That file (`T3K-sweep-v3.wav`) ships with the OS image, so there's nothing to download.
+The test signal (`T3K-sweep-v3.wav`) is part of the OS image. You need a guitar only for **Listen**.
 
-The pi-Stomp's output is capable enough to drive an amp or pedal front-end directly; use the **Input Gain** control to match the send level to what a guitar would deliver. A reamp box (which attenuates line level to instrument level and raises the source impedance) gives a cleaner, more standardized match, but it isn't required — full-rig and pedal captures work fine without one. You would only need to add preamp gain instead if you were capturing a bare power-amp / FX-return input, which expects line level.
+Out 2 can drive a pedal or the front of an amp directly. A reamp box attenuates line level to instrument level and raises the source impedance. This gives a more standardized match, but it isn't required. If you capture a bare power amp or an FX return, that input expects line level. If Out 2 is too quiet for it, add a preamp.
 
-### Capture workflow
+### What happens to your pedalboard
 
-1. Connect pi-Stomp **Out 2** to your amp or pedal input (directly, or through a reamp box)
-2. Connect a microphone or load box from your amp back to pi-Stomp **In 2**
-3. Open the System Menu and select **NAM Capture**
+NAM Capture disconnects your pedalboard from both outputs while it is open. This prevents a feedback loop through the pedal that you capture. **Out 1** plays the signal that comes back on In 2. To capture in silence, disconnect Out 1.
 
-**Out 1** plays back the wet signal coming from the captured pedal or amp, so you can monitor the capture. If you don't want to hear it, leave Out 1 disconnected during the capture.
+Your pedalboard, Input Gain, and Output Volume come back when you close the screen. If you change pedalboards, the screen closes and a capture in progress is cancelled.
 
-The capture panel shows the setup view:
+### Make a capture
 
-<img src="{{ '/assets/images/nam-idle.png' | url }}" alt="NAM Capture — idle/setup view" class="plugin-screenshot">
+<img src="{{ '/assets/images/nam-ready.png' | url }}" alt="NAM Capture with levels set and Record selected" class="plugin-screenshot">
 
-- **Name** — name your capture (appears as the filename)
-- **Input Gain** — adjust the level of the returning signal at In 2 (Tweak 1)
-- **Headphone Vol** — adjust monitoring volume (Tweak 2)
-- **Start** — begins the capture
+1. Connect the cables, then open the System Menu and select **Capture**.
+2. Select **Name** and enter a name for the file.
+3. Turn Tweak 3 to set **Out2**. This is how hard pi-Stomp drives the pedal.
+4. Select **Set levels**. pi-Stomp plays the loudest parts of the test signal for a few seconds. It then sets the In 2 gain so that the recording peaks about 4 dB below clipping.
+5. Select **Record**. The recording takes 3 minutes and 10 seconds.
 
-### During capture
+If you change Out2, you must set the levels again.
 
-The panel switches to the capture view with a progress bar, elapsed time, and live input/output meters:
+On a HiFiBerry sound card, Out2 has no effect, because the card has no output volume control.
 
-<img src="{{ '/assets/images/nam-capturing.png' | url }}" alt="NAM Capture — in progress" class="plugin-screenshot">
+### Check the drive level by ear
 
-The sweep takes about 3 minutes. Play nothing during the sweep — the reamp signal does the work. The meters show:
+<img src="{{ '/assets/images/nam-listen.png' | url }}" alt="NAM Capture — Listen" class="plugin-screenshot">
 
-- **OUT** — the level being sent to your amp
-- **IN** — the level coming back from your microphone or load box
+**Set levels** prevents clipping at In 2. It cannot tell you if Out 2 drives the pedal too hard. To hear this, connect a guitar to In 1 and select **Listen**. Your guitar goes through the pedal to Out 1, and you can turn Out2 while you play.
 
-If the input clips (red), the capture will fail. Reduce your amp's volume or adjust the microphone position.
+With Input Gain at 0 dB, an Out2 of −5 dB sends the guitar to the pedal at its original level. If you change one, change the other by the opposite amount: at an Input Gain of −3 dB, use −2 dB. This was measured on the IQaudIO codec.
 
-### After capture
+### While it records
 
-#### Success
+<img src="{{ '/assets/images/nam-recording.png' | url }}" alt="NAM Capture — recording" class="plugin-screenshot">
 
-<img src="{{ '/assets/images/nam-done.png' | url }}" alt="NAM Capture — complete" class="plugin-screenshot">
+The screen does not change during the recording, because LCD updates add noise to the inputs. There is no progress bar. Do not touch the controls on the pedal or amp.
 
-The captured WAV file is saved to `/home/pistomp/data/user-files/Audio Recordings/`. Transfer it to a computer and train it using the [NAM trainer](https://github.com/mikeoliphant/neural-amp-modeler) or the [Tone3000 capture page](https://tone3000.com/capture).
+**Cancel** stops immediately and keeps no file.
 
-#### Failure
+### After the recording
 
-<img src="{{ '/assets/images/nam-failed.png' | url }}" alt="NAM Capture — failed" class="plugin-screenshot">
+<img src="{{ '/assets/images/nam-saved.png' | url }}" alt="NAM Capture — saved, with peak and noise levels" class="plugin-screenshot">
 
-The panel shows the error message and freezes the meters for diagnosis. Common causes:
+The screen shows the file name, the loudest peak, and the noise level that In 2 recorded while the test signal was silent.
 
-- Input signal too hot (clipping)
-- No signal from the amp (check connections)
-- Sweep file not found (old image?)
+The WAV file is in `/home/pistomp/data/user-files/Audio Recordings/`. If the name is already in use, pi-Stomp adds a number and keeps the older file. Copy the file to a computer and train it with the [NAM trainer](https://github.com/sdatkinson/neural-amp-modeler) or the [Tone3000 capture page](https://tone3000.com/capture).
 
-#### Aborted
+### If it stops
 
-<img src="{{ '/assets/images/nam-aborted.png' | url }}" alt="NAM Capture — aborted" class="plugin-screenshot">
+<img src="{{ '/assets/images/nam-too-loud.png' | url }}" alt="NAM Capture — Too loud" class="plugin-screenshot">
 
-You can abort at any time during capture.
+A recording that stops early saves no file.
+
+| Message | Cause | What to do |
+|---------|-------|------------|
+| **Too loud** | In 2 clips at the lowest gain that NAM Capture uses | Turn down the output of the pedal, load box, or preamp, then select **Retry** |
+| **No signal** | Nothing comes back on In 2 | Make sure that the pedal is on and has power, and that the cables are in Out 2 and In 2 |
+| **Clipped at** (time) | In 2 clipped during the recording | Select **Set levels**. If it happens again, turn down the output of the pedal |
+| **Audio dropped out** | pi-Stomp did not process the audio in time, so the recording has a gap | Select **Retry**. If it happens again, load a pedalboard that uses less CPU |
+| **Something went wrong** | The audio engine or the recorder failed. JACK at a rate other than 48 kHz also causes this | Make sure that the audio works and that JACK runs at 48 kHz, then try again |
 
 ## Free NAM resources
 
