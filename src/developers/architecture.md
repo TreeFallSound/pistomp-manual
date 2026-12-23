@@ -63,7 +63,7 @@ pi-Stomp updates the LCD before the echo comes back so the UI feels instant. The
 Two channels:
 
 - **REST** (port 80) — load pedalboards, switch snapshots, read BPM. Request-response.
-- **WebSocket** (port 80/websocket) — live state. MOD-UI broadcasts parameter changes, bypass toggles, and snapshot loads. pi-Stomp listens and updates the LCD.
+- **WebSocket** (port 80/websocket) — live state. MOD-UI broadcasts parameter changes, bypass toggles, snapshot loads, and session recording state. pi-Stomp listens, sends recording commands here too, and updates the LCD.
 
 The WebSocket bridge runs in a background thread with automatic reconnection.
 

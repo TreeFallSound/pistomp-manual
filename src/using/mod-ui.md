@@ -141,15 +141,17 @@ See [Playing Live]({{ '/using/playing-live/#setlists-and-banks' | url }}) for th
 
 ## Recording your session
 
-In version 3.0-13 and above, MOD-UI gains the ability to record the output of your pedalboard into a 32-bit stereo WAV (Out1/Out2). This can be triggered by clicking the record button on the bottom toolbar:
+In version 3.0-13 and above, MOD-UI records the output of your pedalboard into a 32-bit float stereo WAV (Out1/Out2). Start recording by clicking the record button on the bottom toolbar:
 
 <img src="{{ '/assets/images/mod-ui-record-button.png' | url }}" alt="Start recording button in the bottom bar">
 
-The recording button will turn into a stopwatch, showing you how much time has elapsed since recording has begun. Recordings are limited to 4GB (about 5 hours, 48 minutes at 48 KHz), and you must have sufficient space available on your SD card to begin recording. To stop recording click the button again; a pop-up will then appear, allowing you to download the file:
+The record button turns into a stopwatch and shows elapsed time. Recordings go to the Audio Recordings folder in the file manager. The file has a 4 GB limit, about 3 hours at 48 KHz. MOD-UI refuses to start recording when free space on the SD card is below 500 MB. To stop recording, click the button again. A pop-up then shows the filename and duration and provides a download link:
 
 <img src="{{ '/assets/images/mod-ui-record-notification.png' | url }}" alt="Recording saved notification" class="figure-narrow">
 
-The file can also be downloaded anytime by navigating to the file manager.
+The file can also be downloaded at any time from the file manager.
+
+To start or stop recording from the floor, add `toggle_recording` to a footswitch `longpress` in [Configuration]({{ '/using/configuration/#long-press-actions' | url }}), for example as a chord with another action. Long-press that footswitch to toggle recording. While recording, the footswitch LED blinks once per second. On the v3 LED strip the on phase is red; the off phase shows the switch's normal LED state. A short press still runs the switch's normal action. If a pedalboard change removes the recording footswitch, pi-Stomp stops the recording. The browser button and stopwatch follow the same recording state.
 
 ## The file manager
 

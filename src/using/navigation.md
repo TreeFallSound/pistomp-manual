@@ -107,6 +107,12 @@ To save the tempo for a pedalboard: System Menu → **Pedalboard Management** �
 
 Few plugins read the host tempo. Bollie Delay does, but only with its Tempo Mode set to **MOD/Host** — at any other setting it ignores your taps and nothing appears to happen.
 
+## Recording
+
+Long-press the footswitch or chord configured with `longpress: toggle_recording` to start or stop a MOD-UI session recording. While recording, the LED of each footswitch that owns the action blinks once per second. The on phase is red on the v3 LED strip; the off phase shows the switch's normal LED state. A short press still runs the switch's normal action.
+
+See [Recording your session]({{ '/using/mod-ui/#recording-your-session' | url }}) for the browser controls and [Configuration]({{ '/using/configuration/#long-press-actions' | url }}) for the footswitch setting.
+
 ## Notes panel
 
 v3.2.0 adds a notes panel for pedalboard and plugin annotations. Notes appear with a `✎` prefix on the pedalboard grid. Access them from the system menu or plugin long-press menu.
