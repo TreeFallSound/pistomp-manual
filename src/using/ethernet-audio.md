@@ -89,8 +89,9 @@ The first time, it opens Terminal and asks for the pi-Stomp password. This insta
 ## Record
 
 1. Connect the cable
-2. Open PiStomp Companion and wait for its menu to show **Linked to pi-Stomp** or **Ready**
-3. In your DAW, select **pi-Stomp** as the audio device
+2. Open PiStomp Companion and choose **Start JackBridge** from its menu
+3. Wait for the menu to show **Linked to pi-Stomp** or **Ready**. This takes about 10 seconds
+4. In your DAW, select **pi-Stomp** as the audio device
 
 | Channel | Name | Signal |
 |---------|------|--------|
@@ -154,6 +155,8 @@ sudo launchctl kickstart -k system/com.treefallsound.companion.route
 ```
 
 ### The DAW is silent
+
+The DAW shows the pi-Stomp device even when JackBridge is stopped. Choose **Start JackBridge** in the Companion menu. If it runs already:
 
 1. Open the **Routing** menu. If a pair is marked **changed**, choose **Reset Audio Connections**
 2. Select the pi-Stomp device again in the DAW
