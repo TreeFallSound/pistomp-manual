@@ -16,7 +16,7 @@ Connect the pi-Stomp to a Mac with an Ethernet cable and it becomes an audio dev
 ## What you need
 
 - An Apple Silicon Mac with macOS 13 or later
-- A pi-Stomp with version 3.3.1 or later
+- A pi-Stomp with the latest updates
 - An Ethernet cable, and a USB Ethernet adapter if your Mac has no Ethernet port
 
 Connect the cable directly from the Mac to the pi-Stomp. Audio does not run over Wi-Fi: the timing varies too much, and you hear dropouts.
@@ -121,12 +121,22 @@ Click the network icon in the toolbar and choose **Wired Connection**. The row o
 |-----|-------------------|
 | **IP** | The address of the wired port |
 | **Sample Rate**, **Period** | The audio settings of the pi-Stomp |
-| **xruns** | Dropouts in the last 1, 5, and 15 minutes |
+| **xruns 1/5/15m** | Dropouts in the last 1, 5, and 15 minutes |
+| **Link ports** | How many of the 6 channels are connected. **6/6 wired** is normal |
 
-- **Enable** / **Disable** starts and stops the pi-Stomp side by hand
-- **Mute MOD** silences the pedalboard at the pi-Stomp outputs. Use it when you monitor through the DAW, or you hear everything twice
+You only see **IP** until the Mac starts audio. The Mac starts and stops both ends, so there is nothing to turn on here.
 
-Watch the 1-minute count during a take. If it climbs, see [Clicks and dropouts](#clicks-and-dropouts).
+**Mute MOD** silences the pedalboard at the pi-Stomp outputs. Use it when you monitor through the DAW, or you hear everything twice.
+
+Watch the first xruns number during a take. If it climbs, see [Clicks and dropouts](#clicks-and-dropouts).
+
+A row with ⚠ needs your attention:
+
+| Warning | What to do |
+|---------|------------|
+| **Link: resyncing** | The pi-Stomp keeps losing the Mac. Choose **Restart JackBridge** in the Companion menu |
+| **Adapters: 2 (duplicate)** | Two copies of the link are running. Choose **Restart JackBridge** |
+| **Route: none**, or a name that starts with **wl** | Audio is not using the cable. Check the cable, then choose **Restart JackBridge** |
 
 ## Troubleshooting
 
