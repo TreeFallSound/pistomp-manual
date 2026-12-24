@@ -94,11 +94,11 @@ The first time, it opens Terminal and asks for the pi-Stomp password. This insta
 
 | Channel | Name | Signal |
 |---------|------|--------|
-| Inputs 1–2 | **Wet L, Wet R** | The pedalboard output |
-| Inputs 3–4 | **Dry L, Dry R** | Your guitar, before the pedalboard |
+| Inputs 1–2 | **ModOut1, ModOut2** | The pedalboard output |
+| Inputs 3–4 | **In1, In2** | Your guitar, before the pedalboard |
 | Outputs 1–2 | **Out1, Out2** | From the DAW to the pi-Stomp outputs |
 
-Record all four inputs. If you want a different tone later, you have the dry take to re-amp in the DAW. Wet arrives after dry by the delay of your pedalboard, so line the tracks up by ear before you blend them.
+In1, In2, Out1, and Out2 match the labels on the pi-Stomp. Record all four inputs. If you want a different tone later, you have the dry take to re-amp in the DAW. ModOut arrives after In by the delay of your pedalboard, so line the tracks up by ear before you blend them.
 
 The device appears in System Settings → Sound too, so you can play any Mac audio through the pi-Stomp.
 
