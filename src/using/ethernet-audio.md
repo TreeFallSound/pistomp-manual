@@ -9,173 +9,180 @@ eleventyNavigation:
 
 # Ethernet Audio (alpha)
 
-The pi-Stomp can act as an audio interface for a DAW over an Ethernet cable — sending its audio to your computer and receiving audio back. Jackbridge shows up as 4-in / 2-out interface: you can record the exact signal your pedalboard is producing, as well as the unaltered input.
+Connect the pi-Stomp to a Mac with an Ethernet cable and it becomes an audio device with 4 inputs and 2 outputs at 48 kHz. Record the pedalboard and the dry signal in your DAW at the same time, and send a stereo mix back. Your pedalboard keeps running.
 
-This runs on netJACK2, JACK's own network transport. The pi-Stomp keeps running its normal audio stack and JackBridge attaches as one more client, so your pedalboard doesn't change or reload when you turn it on.
-
-**Alpha status:** This feature often fails to start, the Mac side requires manual package installation, and there are a few known bugs, mostly with startup racing. Only Apple Silicon Macs are supported.
-
-## The one thing to understand first
-
-The Pi's audio codec ticks off one crystal. The Mac's CoreAudio device ticks off another. These are two independent physical oscillators on two separate boards. Even with perfect crystals (~±20 ppm), they drift relative to each other — at 48 kHz, 20 ppm is roughly one sample per second of relative skew. Over any session longer than `buffer_size / drift_rate` seconds, the faster clock produces more samples than the slower one consumes.
-
-To bridge them, the Pi-side **netadapter** resamples — interpolating between samples to match the Mac's clock rate. The result is not bit-exact and never can be under this hardware topology. For DAW recording of guitar or vocal signals the artifacts are inaudible at default settings. For null tests or archival capture, this is the wrong tool.
-
-The resampler lives in one place:
-
-```
-Pi codec (clock A) → jackd → netadapter ──UDP──> netmanager → jackd → daemon → shm → HAL → Mac CoreAudio (clock B)
-                              ▲
-                    resampler here (only SRC in path)
-```
-
-The Mac side is a single clock domain end-to-end. All clock-domain crossing happens on the Pi.
+> **This is alpha software.** Expect to restart it sometimes. It runs on Apple Silicon Macs only.
 
 ## What you need
 
-- An Ethernet cable from the pi-Stomp to your Mac, or to a switch both are on
-- An Apple Silicon Mac (arm64) — Intel Macs are not supported
-- The JackBridge packages installed on the Mac
+- An Apple Silicon Mac with macOS 13 or later
+- A pi-Stomp with the latest updates
+- An Ethernet cable, and a USB Ethernet adapter if your Mac has no Ethernet port
 
-A direct cable between the two works and is the lowest-latency option; the service prefers a direct-cable `169.254.x` link when it finds one.
+Connect the cable directly from the Mac to the pi-Stomp. Audio does not run over Wi-Fi: the timing varies too much, and you hear dropouts.
 
-## Mac setup
+## Set up your Mac
 
-### Install
+You do this one time.
 
-Download the latest release from the [JackRouter releases page](https://github.com/sastraxi/JackRouter/releases). Each release has two `.pkg` files — install both, in order:
+### 1. Install the packages
 
-1. **`jack2-<version>.pkg`** — the JACK2 fork with the multicast-interface pin. Stock JACK2 1.9.22 is missing this; without it, netJACK2 discovery times out on hosts with both Wi-Fi and a direct-cable NIC. Installs to `/usr/local` (separate from Homebrew's `/opt/homebrew`).
-2. **`JackBridge-<version>.pkg`** — the HAL driver, daemon, LaunchAgents, route watcher, and `jackd-launch` wrapper. Right-click > Open to bypass Gatekeeper on first install.
+Download the two `.pkg` files from the [PiStomp Companion releases page](https://github.com/TreeFallSound/pistomp-companion/releases). Install them in Terminal, `jack2` first:
 
-Re-running the same `JackBridge-*.pkg` is safe — the postinstall preserves a hand-edited `config.plist`.
+```sh
+sudo installer -pkg ~/Downloads/jack2-*.pkg -target /
+sudo installer -pkg ~/Downloads/PiStompCompanion-*.pkg -target /
+```
 
-### Daily workflow
+The packages are not signed, so macOS refuses a double-click.
 
-1. **Connect** the Ethernet cable directly from your Mac to the pi-Stomp
-2. **Verify Mac services** are running:
-   ```sh
-   jackbridge-ctl status
-   # If not running:
-   jackbridge-ctl start
-   ```
-3. **Start the pi-Stomp side** — on the LCD, tap the network icon, choose **Wired Connection**, then tap **Enable**
-4. **Confirm the connection** — on the Mac, run `jack_lsp | grep pistomp`. You should see several ports within ~10 seconds
-5. **Select JackBridge in your DAW** as the audio device
+The pi-Stomp has its half already. The `.deb` files on the releases page are for testing.
 
-### What you get in the DAW
+### 2. Put Wi-Fi first
 
-| DAW input | Source |
-|-----------|--------|
-| In1, In2 | Raw HW capture from pi (guitar pre-pedalboard) |
-| ModOut1/2 | Post-mod-host wet (the pedalboard tone) |
-| **Out1/2** | Stereo monitor return back to the pi |
+The pi-Stomp has no internet connection to share. If macOS prefers the cable, your Mac goes offline.
 
-### System audio through the pi
+1. Open System Settings → Network
+2. Click **…** → **Set Service Order**
+3. Drag **Wi-Fi** above your Ethernet adapter
 
-Set **System Settings → Sound → Output → JackBridge** to route all system audio (Spotify, browser, video) through the pi's audio hardware. Latency is ~5–15 ms — fine for music, fine for video, edge-case for games or Zoom.
+### 3. Give the adapter a fixed address
 
-## pi-Stomp setup
+Without this step, audio takes about 20 seconds to come back each time you connect the cable. With it, the link is ready in about 3 seconds.
 
-1. Highlight the **network** icon in the toolbar and click
-2. Choose **Wired Connection** — the row only appears when a cable is actually plugged in and the link is up
-3. Click **Enable**
+1. Connect the cable, then find the name of your adapter:
 
-The screen is titled **Ethernet Audio Interface** and shows:
+```sh
+networksetup -listallnetworkservices
+```
+
+2. Set the address. Replace `USB 10/100/1000 LAN` with the name of your adapter:
+
+```sh
+networksetup -setmanual "USB 10/100/1000 LAN" 169.254.125.10 255.255.0.0
+```
+
+3. Check it. **Router** must show `(null)`:
+
+```sh
+networksetup -getinfo "USB 10/100/1000 LAN"
+```
+
+If macOS refuses the change, put `sudo` in front of the command.
+
+> **Do not set a router.** macOS looks for the router before it uses the cable. The pi-Stomp is not a router and does not answer, so macOS waits 60 seconds.
+
+| Configure IPv4 | Link ready after you connect the cable |
+|----------------|------------------------|
+| Manual, no router | 3 s |
+| Using DHCP (the macOS default) | 18 s |
+| Manual, with a router | 61 s |
+
+We measured these on one Mac with macOS 27. To go back to the default, use `networksetup -setdhcp` and the name of your adapter.
+
+### 4. Open PiStomp Companion
+
+The Companion has no window. Look for the pi-Stomp icon in the menu bar.
+
+The first time, it opens Terminal and asks for the pi-Stomp password. This installs an SSH key, which lets the Companion start audio on the pi-Stomp for you. If you changed the hostname from `pistomp.local`, enter the new one in **Settings…**.
+
+## Record
+
+1. Connect the cable
+2. Open PiStomp Companion and choose **Start JackBridge** from its menu
+3. Wait for the menu to show **Linked to pi-Stomp** or **Ready**. This takes about 10 seconds
+4. In your DAW, select **pi-Stomp** as the audio device
+
+| Channel | Name | Signal |
+|---------|------|--------|
+| Inputs 1–2 | **ModOut1, ModOut2** | The pedalboard output |
+| Inputs 3–4 | **In1, In2** | Your guitar, before the pedalboard |
+| Outputs 1–2 | **Out1, Out2** | From the DAW to the pi-Stomp outputs |
+
+In1, In2, Out1, and Out2 match the labels on the pi-Stomp. Record all four inputs. If you want a different tone later, you have the dry take to re-amp in the DAW. ModOut arrives after In by the delay of your pedalboard, so line the tracks up by ear before you blend them.
+
+The device appears in System Settings → Sound too, so you can play any Mac audio through the pi-Stomp.
+
+When you quit the Companion, audio stops on both ends.
+
+## Change the routing
+
+The Mac runs a JACK server, so you can connect other JACK programs to the pi-Stomp. The **Routing** menu in the Companion shows each pair of channels, and marks it **changed** when you have rewired it.
+
+**Reset Audio Connections** puts the default connections back. The DAW keeps the device. The defaults also come back each time the pi-Stomp connects.
+
+## On the pi-Stomp
+
+Click the network icon in the toolbar and choose **Wired Connection**. The row only appears when the cable is connected.
+
+<img src="{{ '/assets/images/lcd-ethernet-audio.png' | url }}" alt="The Ethernet Audio Interface screen" class="figure-narrow">
 
 | Row | What it tells you |
 |-----|-------------------|
-| **IP** | The wired address. Shown whether or not the bridge is running |
-| **Sample Rate** | The negotiated rate, once running |
-| **Period** | Frames per period, once running |
-| **xruns 1m / 5m / 15m** | Dropout counts over the last minute, five minutes, and fifteen |
+| **IP** | The address of the wired port |
+| **Sample Rate**, **Period** | The audio settings of the pi-Stomp |
+| **xruns 1/5/15m** | Dropouts in the last 1, 5, and 15 minutes |
+| **Link ports** | How many of the 6 channels are connected. **6/6 wired** is normal |
 
-The three XRUN buckets are the reason to keep this screen open during a take. Network audio is less forgiving than a local card, and a rising 1-minute count tells you the link is struggling while there's still time to do something about it. If they climb, raise the period on the DAW side before blaming the cable.
+You only see **IP** until the Mac starts audio. The Mac starts and stops both ends, so there is nothing to turn on here.
 
-**Mute MOD** silences the pi-Stomp's own outputs while the bridge keeps streaming. Use it when the DAW is already monitoring and you don't want the sound twice.
+**Mute MOD** silences the pedalboard at the pi-Stomp outputs. Use it when you monitor through the DAW, or you hear everything twice.
 
-## Configuration
+Watch the first xruns number during a take. If it climbs, see [Clicks and dropouts](#clicks-and-dropouts).
 
-`/Library/Application Support/JackBridge/config.plist` — saving it kicks the LaunchAgents (WatchPaths).
+A row with ⚠ needs your attention:
 
-- **ClockDeviceUID** — CoreAudio UID for jackd's backend device. Empty = auto-detect built-in output. Headless Macs (Mac mini / Studio) must set this explicitly — enumerate UIDs with `system_profiler SPAudioDataType` or `jackd -d coreaudio -l`.
-- **PeriodFrames** — The dominant latency knob; 64 or 128 is recommended. Must match the pi-Stomp's period or netJACK2's resampler chokes.
-- **NetworkInterface** — Name of the NIC to use. Empty = auto-detect (prefers 169.254.x).
+| Warning | What to do |
+|---------|------------|
+| **Link: resyncing** | The pi-Stomp keeps losing the Mac. Choose **Restart JackBridge** in the Companion menu |
+| **Adapters: 2 (duplicate)** | Two copies of the link are running. Choose **Restart JackBridge** |
+| **Route: none**, or a name that starts with **wl** | Audio is not using the cable. Check the cable, then choose **Restart JackBridge** |
 
 ## Troubleshooting
 
-### I lost internet on my Mac
+Start with the menu bar. The first line of the Companion menu tells you what it is waiting for.
 
-macOS often prioritizes the Ethernet cable over Wi-Fi. Since the pi has no internet gateway, your Mac gets stuck trying to use it.
+### Your Mac lost its internet connection
 
-**Fix:** System Settings > Network > ... (three dots) > **Set Service Order...** > Drag **Wi-Fi** above your Ethernet device.
+Wi-Fi is below Ethernet. See [Put Wi-Fi first](#2-put-wi-fi-first).
 
-### Services aren't starting or I see the wrong ports
+### Audio is slow to come back after you connect the cable
 
-**Conflicts:** MOD Desktop, Jamulus, or SONOBUS may have started their own JACK server. JackBridge connects to theirs instead of its own managed one.
+Check the address with `networksetup -getinfo`. If **Router** shows an address, repeat [step 3](#3-give-the-adapter-a-fixed-address).
 
-**Fix:** Quit those apps, then run `jackbridge-ctl restart`.
+### "A different program uses JACK"
 
-### Pi ports don't appear in `jack_lsp`
+MOD Desktop, Jamulus, and SonoBus can start their own JACK server. Quit them. The Companion starts by itself.
 
-The multicast route is landing on Wi-Fi instead of Ethernet.
+### The pi-Stomp never connects
 
-```sh
-sudo launchctl kickstart -k system/com.jackbridge.route
-```
-
-### Audio is silent but ports are visible
-
-1. **Check connections:** `jack_lsp -c` — ensure `pistomp` ports are connected to `JackBridge` ports
-2. **Wait for sync:** netJACK2's resampler takes 5–10 seconds to stabilize on a fresh connection
-3. **Pi-side check:** SSH into the pi (`ssh pistomp@pistomp.local`) and run `jack_lsp`. If the pi doesn't see its own `system` hardware ports, it has nothing to send
-4. **Restart pi-Stomp:** Toggle Ethernet Audio off and on again from the LCD
-
-### Audio is distorted or has clicks
-
-**Fix:** Increase `PeriodFrames` in `config.plist` (try 128). Avoid raising `JitterFrames` — it defaults to 0 and the multicast-pin path means we no longer need a HAL-side safety lead.
-
-### jackd won't start on Wi-Fi
-
-This is intentional. The route daemon only enables jackd when a wired interface is up. No matter how fast your Wi-Fi is, there's no way to get package jitter low enough for the link to be useful. You would see this as no (or awful-sounding) audio and constant xruns. Plug in the Ethernet cable and jackd will start within ~2 seconds.
-
-### JackBridge doesn't appear in Audio MIDI Setup
-
-Codesigning issue or non-arm64 build. Check:
+1. Check that the menu does not show **Waiting for wired connection**. If it does, check the cable
+2. Choose **Restart JackBridge** from the menu
+3. Restart the route service:
 
 ```sh
-log show --predicate 'subsystem == "com.apple.audio.coreaudiod"' --last 10m
+sudo launchctl kickstart -k system/com.treefallsound.companion.route
 ```
 
-### Audio works for 10 seconds then silence
+### The DAW is silent
 
-jackd crashed. The daemon doesn't notice (known issue — the shutdown handler is not yet registered). Check logs:
+The DAW shows the pi-Stomp device even when JackBridge is stopped. Choose **Start JackBridge** in the Companion menu. If it runs already:
 
-```sh
-jackbridge-ctl logs
-```
+1. Open the **Routing** menu. If a pair is marked **changed**, choose **Reset Audio Connections**
+2. Select the pi-Stomp device again in the DAW
 
-Manual recovery: `jackbridge-ctl restart`.
+A restart of JackBridge removes the device for a moment, and some DAWs do not pick it up again.
 
-### Clicks/dropouts
+### Clicks and dropouts
 
-In order of likelihood:
+Open **Settings…** → **Pi tuning** and raise **Net latency** and **Net ring** together. Then click **Apply**. Higher values add monitoring latency, so stop at the lowest pair that is clean.
 
-1. Mac jackd missing `-P 75` — the default priority is 10, which underflows constantly. The LaunchAgent should set this; verify with `ps aux | grep jackd`
-2. Mac on Wi-Fi — netJACK2 needs wired gigabit on both ends
-3. Pi-side buffer too small — bump period on the pi side
-4. Almost never JackBridge itself
+### Reporting a problem
 
-## Notes
+Choose **Network Diagnostics…** while the problem is happening. A restart clears the evidence. The Companion saves a report in `~/Library/Logs/JackBridge/`. Attach it to an [issue](https://github.com/TreeFallSound/pistomp-companion/issues) and say what you heard, and when.
 
-The bridge is enabled on demand from the LCD and is not started at boot, so it costs nothing when you aren't recording.
+## How it works
 
-If **Wired Connection** never appears, the pi-Stomp sees no wired carrier — check the cable and that the far end is powered. If it appears but enabling fails, the service could not find a wired interface to pin the netJACK2 multicast group to; that failure is deliberate and loud, because the alternative is discovery leaking out over Wi-Fi and appearing to work while sounding terrible.
+The pi-Stomp and the Mac each have their own audio clock, and no two clocks run at the same speed. The pi-Stomp resamples its audio to follow the Mac. You will not hear this on a guitar track, but a null test against the original will fail.
 
-To pin the bridge to a particular NIC on the pi side, set `JACKBRIDGE_IFACE` in `/etc/default/jackbridge`. Leaving it unset auto-detects.
-
-### Known issues
-
-- **Stale master entries on reconnect:** When the pi-Stomp disconnects and reconnects quickly, the Mac's netmanager doesn't clean up the old `pistomp` client entry. JACK appends `-01`, creating a duplicate slave that fights the original. The pi side has a 3-second delay to mitigate this, but rapid toggling can still trigger it. If you see `WriteResample` or `ringbuffer failure` errors on the pi, wait 10 seconds and toggle again.
-- **Proxy-ARP poisoning:** The Mac's kernel sends ARP requests for the pi's link-local IP out every interface matching 169.254/16. A wifi router may proxy-ARP a reply with its own MAC, poisoning the cache. The `jackbridge-route-watcher` daemon handles this by pinning a host route to the wired interface, but it takes a few seconds to establish.
-- **jackd priority must be -P 75:** macOS jackd defaults to priority 10, which causes the netJACK2 master client to miss deadlines constantly. The LaunchAgent sets this, but if you're running jackd manually, you must pass `-P 75` explicitly.
+The transport is netJACK2, part of [JACK](https://jackaudio.org). The Mac side started as [JackRouter](https://github.com/madhatter68/JackRouter) by madhatter68. The source is at [pistomp-companion](https://github.com/TreeFallSound/pistomp-companion) and [jack2](https://github.com/TreeFallSound/jack2).
