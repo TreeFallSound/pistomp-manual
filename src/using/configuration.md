@@ -140,9 +140,13 @@ Fields marked ✓ do something when you put them in a per-pedalboard `config.yml
 | `previous_pedalboard` | Load the previous pedalboard |
 | `toggle_bypass` | Global bypass on/off |
 | `toggle_tuner_enable` | Open or close the tuner |
+| `toggle_metronome_enable` | Toggle the metronome |
 | `toggle_tap_tempo_enable` | Enter or leave tap tempo mode |
+| `toggle_recording` | Start or stop MOD-UI session recording |
 
 `set_mod_tap_tempo` is not in this list. It taps a tempo in, so it needs the timing of the press itself and is reachable only through the separate `tap_tempo:` key.
+
+`toggle_recording` starts or stops a session recording in MOD-UI. On a footswitch, its LED blinks once per second while recording. The on phase shows the recording color (red on the v3 LED strip); the off phase shows the LED state that the switch would have with recording off. Hardware with a single LED turns that LED on during the on phase. Any footswitch whose resolved `longpress` contains `toggle_recording` owns this blink, so switches that share the name form a chord and all blink. A short press still runs the switch's normal action. When a pedalboard load leaves no footswitch with `toggle_recording` in its resolved `longpress`, and the previous pedalboard had one, pi-Stomp stops the recording.
 
 Remember that a pedalboard change drops audio for a few seconds while a snapshot change does not, so `next_pedalboard` belongs between songs rather than inside one.
 
