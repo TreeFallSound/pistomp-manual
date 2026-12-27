@@ -31,6 +31,30 @@ pi-Stomp controls → ALSA Midi Through (client 14:0)
     → MOD-UI (for wiring to LV2 MIDI plugins)
 ```
 
+ ## Program Change navigation
+
+A MIDI Program Change message can load a pedalboard or a snapshot. The defaults avoid pi-Stomp's control channel:
+
+| Message | MIDI channel | Program 0 selects |
+|---------|--------------|-------------------|
+| Pedalboard change | 15 | First pedalboard in the current bank (or All User Pedalboards when no bank is selected) |
+| Snapshot change | 16 | First snapshot on the current pedalboard |
+
+Program numbers are 0-based: program 1 selects the second item, program 2 the third, and so on. Out-of-range program numbers do not change the pedalboard or snapshot. The selected pedalboard or snapshot is loaded in MOD-UI, and pi-Stomp updates its LCD from the same state change. Both messages work while MOD-UI is open.
+
+A Program Change on any other channel, including the control channel 14, does not change the pedalboard or snapshot.
+
+The default channels are stored in `/home/pistomp/data/profile5.json`:
+
+```json
+{
+  "midiChannelForPedalboardsNavigation": 15,
+  "midiChannelForSnapshotsNavigation": 16
+}
+```
+
+Change these values in the file and restart `mod-ui` to use different channels. Use 1–16 for MIDI channels 1–16, or 0 to disable Program Change navigation.
+
 ## MIDI learn
 
 Any plugin parameter can be mapped to any MIDI CC:
