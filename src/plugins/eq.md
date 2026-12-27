@@ -153,24 +153,24 @@ Place it early — before dirt — if you want to shape what the clipper sees, o
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| x42-eq | Robin Gareus | GPL-2.0+ | [github.com/x42/fil4.lv2](https://github.com/x42/fil4.lv2) |
-| 4-Band Parametric Filter | Fons Adriaensen | GPL-2.0+ | [gitlab.com/drobilla/fomp](https://gitlab.com/drobilla/fomp) |
-| Calf Equalizer 5 Band | Calf Studio Gear | LGPL | [calf.sourceforge.net](http://calf.sourceforge.net) |
-| Kuiza | Harry van Haaren, filter by Fons Adriaensen | GPL-2.0 | [github.com/openAVproductions/openAV-ArtyFX](https://github.com/openAVproductions/openAV-ArtyFX) |
-| rkr Parametric EQ | Josep Andreu, Nasca Octavian Paul, Ryan Billing | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| TAP Equalizer/BW | Tom Szilagyi, after Steve Harris | GPL-2.0 | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
-| TAP Equalizer | Tom Szilagyi, after Steve Harris | GPL-2.0 | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
-| GxBarkGraphicEQ | guitarix team, DSP by Sophocles Orfanidis | GPL-2.0 | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| C\* Eq10 | Tim Goetze (CAPS) | GPL-3.0 | [github.com/mod-audio/caps-lv2](https://github.com/mod-audio/caps-lv2) |
-| C\* Eq10X2 | Tim Goetze (CAPS) | GPL-3.0 | [github.com/mod-audio/caps-lv2](https://github.com/mod-audio/caps-lv2) |
-| GxGraphicEQ | guitarix team | GPL-2.0 | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| GxBooster | guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| GxToneMender | guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Luftikus | lkjb, LV2 port by DISTRHO | GPL | [lkjbdsp.wordpress.com/luftikus](https://lkjbdsp.wordpress.com/luftikus) |
+| x42-eq | Robin Gareus | GPL-2.0-or-later | [github.com/x42/fil4.lv2](https://github.com/x42/fil4.lv2) |
+| 4-Band Parametric Filter | Fons Adriaensen | GPL-2.0-or-later | [gitlab.com/drobilla/fomp](https://gitlab.com/drobilla/fomp) |
+| Calf Equalizer 5 Band | Calf Studio Gear | LGPL-2.0-or-later AND GPL-2.0-or-later | [calf.sourceforge.net](http://calf.sourceforge.net) |
+| Kuiza | Harry van Haaren, filter by Fons Adriaensen | GPL-2.0-or-later | [github.com/openAVproductions/openAV-ArtyFX](https://github.com/openAVproductions/openAV-ArtyFX) |
+| rkr Parametric EQ | Josep Andreu, Nasca Octavian Paul, Ryan Billing | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| TAP Equalizer/BW | Tom Szilagyi, after Steve Harris | GPL-2.0-or-later | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
+| TAP Equalizer | Tom Szilagyi, after Steve Harris | GPL-2.0-or-later | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
+| GxBarkGraphicEQ | guitarix team, DSP by Sophocles Orfanidis | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| C\* Eq10 | Tim Goetze (CAPS) | GPL-3.0-or-later | [github.com/mod-audio/caps-lv2](https://github.com/mod-audio/caps-lv2) |
+| C\* Eq10X2 | Tim Goetze (CAPS) | GPL-3.0-or-later | [github.com/mod-audio/caps-lv2](https://github.com/mod-audio/caps-lv2) |
+| GxGraphicEQ | guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxBooster | guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxToneMender | guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Luftikus | lkjb, LV2 port by DISTRHO | MIT | [lkjbdsp.wordpress.com/luftikus](https://lkjbdsp.wordpress.com/luftikus) |
 | Baxandall | Chris Johnson (Airwindows), port by Hannes Braun | MIT | [hannesbraun.net](https://hannesbraun.net/ns/lv2/airwindows/baxandall) |
-| 3 Band EQ | DISTRHO | LGPL | (source retired) |
-| 3 Band Splitter | DISTRHO | LGPL | (source retired) |
-| LowPassFilter | MOD Team | GPL | [github.com/moddevices/mod-lv2-data](https://github.com/moddevices/mod-lv2-data) |
-| HighPassFilter | MOD Team | GPL | [github.com/moddevices/mod-lv2-data](https://github.com/moddevices/mod-lv2-data) |
+| 3 Band EQ | DISTRHO | LGPL-3.0 | (source retired) |
+| 3 Band Splitter | DISTRHO | LGPL-3.0 | (source retired) |
+| LowPassFilter | MOD Team | GPL-2.0 | [github.com/moddevices/mod-lv2-data](https://github.com/moddevices/mod-lv2-data) |
+| HighPassFilter | MOD Team | GPL-2.0 | [github.com/moddevices/mod-lv2-data](https://github.com/moddevices/mod-lv2-data) |
 
 The CAPS EQs are Tim Goetze's C\* Audio Plugin Suite, LV2-ported by the MOD team. The guitarix EQs are the work of Hermann Meyer, Andreas Degert, Pete Shorthose, and Steve Poskitt, with Orfanidis's EQ sections doing the heavy lifting in the Bark graphic. fomp and fil4 share Fons Adriaensen's parametric filter lineage. The plugins are open-source software built by talented musicians and developers; pi-Stomp just ships them.

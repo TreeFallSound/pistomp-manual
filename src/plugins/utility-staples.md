@@ -75,13 +75,13 @@ This is a numeric meter, not a standards-compliant one — no VU ballistics, no 
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| TinyGain Mono / Stereo | Robin Gareus | GPL-2.0+ | [gareus.org](http://gareus.org/) |
-| C\* Noisegate | Tim Goetze | GPL-3.0 | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
-| Noise Gate (system) | MOD Devices | GPL | [moddevices.com](https://www.moddevices.com) |
-| Mixer / Mixer Stereo | mod-audio | GPLv3.0 | [github.com/mod-audio/mod-audio-mixer-lv2](https://github.com/mod-audio/mod-audio-mixer-lv2) |
-| Level Meter | Robin Gareus | GPL-2.0+ | [gareus.org](http://gareus.org/) |
-| Gain | MOD Devices | GPL | [github.com/mod-audio/mod-utilities](https://github.com/mod-audio/mod-utilities) |
-| Audio Gain (Mono / Stereo) | falkTX | GPL-2.0+ | [github.com/falkTX/Carla](https://github.com/falkTX/Carla) |
-| Switchbox / ToggleSwitch / SwitchTrigger4 | MOD Devices | GPL | [github.com/mod-audio/mod-utilities](https://github.com/mod-audio/mod-utilities) |
-| Spectrum Analyzer | Robin Gareus | GPL-2.0+ | [github.com/x42/modspectre.lv2](https://github.com/x42/modspectre.lv2) |
-| Peak To CC | MOD Devices | GPL | [github.com/mod-audio/mod-utilities](https://github.com/mod-audio/mod-utilities) |
+| TinyGain Mono / Stereo | Robin Gareus | GPL-2.0-or-later | [gareus.org](http://gareus.org/) |
+| C\* Noisegate | Tim Goetze | GPL-3.0-or-later | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
+| Noise Gate (system) | MOD Devices | ISC | [moddevices.com](https://www.moddevices.com) |
+| Mixer / Mixer Stereo | mod-audio | GPL-3.0 | [github.com/mod-audio/mod-audio-mixer-lv2](https://github.com/mod-audio/mod-audio-mixer-lv2) |
+| Level Meter | Robin Gareus | GPL-2.0-or-later | [gareus.org](http://gareus.org/) |
+| Gain | MOD Devices | GPL-2.0 | [github.com/mod-audio/mod-utilities](https://github.com/mod-audio/mod-utilities) |
+| Audio Gain (Mono / Stereo) | falkTX | GPL-2.0-or-later | [github.com/falkTX/Carla](https://github.com/falkTX/Carla) |
+| Switchbox / ToggleSwitch / SwitchTrigger4 | MOD Devices | GPL-2.0 | [github.com/mod-audio/mod-utilities](https://github.com/mod-audio/mod-utilities) |
+| Spectrum Analyzer | Robin Gareus | GPL-2.0-or-later | [github.com/x42/modspectre.lv2](https://github.com/x42/modspectre.lv2) |
+| Peak To CC | MOD Devices | GPL-2.0-or-later | [github.com/mod-audio/mod-utilities](https://github.com/mod-audio/mod-utilities) |

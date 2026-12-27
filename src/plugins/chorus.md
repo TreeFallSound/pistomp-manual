@@ -73,10 +73,10 @@ We've read the source for seven of the fifteen chorus-family plugins on the devi
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| String machine stereo chorus | Jean Pierre Cimalando | GPL-2.0+ | [github.com/jpcima/string-machine](https://github.com/jpcima/string-machine) |
-| C* Wider - Stereo image Synthesis | Tim Goetze / MOD team | GPL-2.0+ | [github.com/moddevices/caps-lv2](https://github.com/moddevices/caps-lv2) |
-| TAP Chorus/Flanger | Tom Szilagyi | GPL-2.0 | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
-| Gx chorus | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| C* ChorusI | Tim Goetze / MOD team | GPL-2.0+ | [github.com/moddevices/caps-lv2](https://github.com/moddevices/caps-lv2) |
-| SWH Multivoice Chorus | Steve Harris | GPL-2.0+ | [github.com/swh/lv2](https://github.com/swh/lv2) |
-| rkr Flanger/Chorus | Nasca Octavian Paul (ZynAddSubFX) | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| String machine stereo chorus | Jean Pierre Cimalando | GPL-2.0-or-later | [github.com/jpcima/string-machine](https://github.com/jpcima/string-machine) |
+| C* Wider - Stereo image Synthesis | Tim Goetze / MOD team | GPL-3.0-or-later | [github.com/moddevices/caps-lv2](https://github.com/moddevices/caps-lv2) |
+| TAP Chorus/Flanger | Tom Szilagyi | GPL-2.0-or-later | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
+| Gx chorus | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| C* ChorusI | Tim Goetze / MOD team | GPL-3.0-or-later | [github.com/moddevices/caps-lv2](https://github.com/moddevices/caps-lv2) |
+| SWH Multivoice Chorus | Steve Harris | GPL-3.0 | [github.com/swh/lv2](https://github.com/swh/lv2) |
+| rkr Flanger/Chorus | Nasca Octavian Paul (ZynAddSubFX) | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |

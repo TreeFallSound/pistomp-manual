@@ -145,12 +145,12 @@ These ship on the device, but their DSP is closed, so we can't tell you what the
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| GxAmplifier-X / GxAmplifier-Stereo-X / GxCabinet | Guitarix team | ISC | [guitarix.org](http://www.guitarix.org/) |
-| Neural Amp Modeler | Mike Oliphant | MIT | [github.com/mikeoliphant/neural-amp-modeler-lv2](https://github.com/mikeoliphant/neural-amp-modeler-lv2) |
-| C\* AmpVTS | Tim Goetze (tonestack after David Yeh) | GPL-3.0 | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
-| C\* CabinetIII / CabinetIV / ToneStack | Tim Goetze | GPL-3.0 | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
-| IR loader cabsim | mod-audio | GPL | [github.com/mod-audio/mod-cabsim-IR-loader](https://github.com/mod-audio/mod-cabsim-IR-loader) |
-| Cabinet Loader | mod.audio | (proprietary) | [mod.audio](https://mod.audio) |
-| TAP Tubewarmth | Tom Szilagyi | GPL-2.0 | [tap-plugins.sourceforge.net](http://tap-plugins.sourceforge.net/index.html) |
-| Valve saturation | Steve Harris (after Ragnar Bendiksen) | GPL-2.0 | [plugin.org.uk](http://plugin.org.uk/) |
-| AIDA-X | AidaDSP | GPL | [github.com/AidaDSP/AIDA-X](https://github.com/AidaDSP/AIDA-X) |
+| GxAmplifier-X / GxAmplifier-Stereo-X / GxCabinet | Guitarix team | GPL-2.0-or-later | [guitarix.org](http://www.guitarix.org/) |
+| Neural Amp Modeler | Mike Oliphant | GPL-3.0 | [github.com/mikeoliphant/neural-amp-modeler-lv2](https://github.com/mikeoliphant/neural-amp-modeler-lv2) |
+| C\* AmpVTS | Tim Goetze (tonestack after David Yeh) | GPL-3.0-or-later | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
+| C\* CabinetIII / CabinetIV / ToneStack | Tim Goetze | GPL-3.0-or-later | [quitte.de/dsp/caps.html](http://quitte.de/dsp/caps.html) |
+| IR loader cabsim | mod-audio | GPL-1.0-or-later | [github.com/mod-audio/mod-cabsim-IR-loader](https://github.com/mod-audio/mod-cabsim-IR-loader) |
+| Cabinet Loader | mod.audio | ISC | [mod.audio](https://mod.audio) |
+| TAP Tubewarmth | Tom Szilagyi | GPL-2.0-or-later | [tap-plugins.sourceforge.net](http://tap-plugins.sourceforge.net/index.html) |
+| Valve saturation | Steve Harris (after Ragnar Bendiksen) | GPL-3.0 | [plugin.org.uk](http://plugin.org.uk/) |
+| AIDA-X | AidaDSP | GPL-3.0-or-later | [github.com/AidaDSP/AIDA-X](https://github.com/AidaDSP/AIDA-X) |

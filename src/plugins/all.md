@@ -11,11 +11,11 @@ eleventyNavigation:
 
 # All Plugins
 
-Every LV2 plugin available on pi-Stomp: {{ plugins.length }} in total. Filter by name or category — this is a raw index, not editorial. The **Usage** column shows how often the plugin appears in shared pedalboards; a blank means unseen. For curated picks, see the editorials: [Gain & Drive]({{ '/plugins/gain-drive/' | url }}), [Amp & Tone]({{ '/plugins/amp-tone/' | url }}), [Delay & Reverb]({{ '/plugins/delay-reverb/' | url }}), [Modulation & Filter]({{ '/plugins/modulation-filter/' | url }}), [Instruments & Looping]({{ '/plugins/instruments-looping/' | url }}). To go from a sound in your head to a saved board, see [Choosing Pedals]({{ '/plugins/choosing-pedals/' | url }}).
+Every LV2 plugin available on pi-Stomp: {{ plugins.length }} in total. Filter by name or category — this is a raw index, not editorial. The **Usage** column shows how often the plugin appears in shared pedalboards; a blank means unseen. Each name links to the source code. Licenses are [SPDX identifiers](https://spdx.org/licenses/). The full notices and license texts are in [THIRD_PARTY_LICENSES.md](https://github.com/TreeFallSound/pi-gen-pistomp/blob/main/THIRD_PARTY_LICENSES.md). For curated picks, see the editorials: [Gain & Drive]({{ '/plugins/gain-drive/' | url }}), [Amp & Tone]({{ '/plugins/amp-tone/' | url }}), [Delay & Reverb]({{ '/plugins/delay-reverb/' | url }}), [Modulation & Filter]({{ '/plugins/modulation-filter/' | url }}), [Instruments & Looping]({{ '/plugins/instruments-looping/' | url }}). To go from a sound in your head to a saved board, see [Choosing Pedals]({{ '/plugins/choosing-pedals/' | url }}).
 
 <div class="plugin-index" id="plugin-index">
   <div class="plugin-index-controls">
-    <input type="search" id="plugin-search" placeholder="Search by name, category, or maintainer…">
+    <input type="search" id="plugin-search" placeholder="Search by name, category, or author…">
     <select id="plugin-category-filter">
       <option value="">All categories</option>
     </select>
@@ -28,7 +28,7 @@ Every LV2 plugin available on pi-Stomp: {{ plugins.length }} in total. Filter by
         <th>Name</th>
         <th>Categories</th>
         <th>Usage</th>
-        <th>Maintainer</th>
+        <th>Author</th>
         <th>License</th>
         <th>Version</th>
       </tr>
@@ -37,7 +37,7 @@ Every LV2 plugin available on pi-Stomp: {{ plugins.length }} in total. Filter by
       {%- for plugin in plugins %}
       <tr data-name="{{ plugin.name | lower }}" data-categories="{{ plugin.categories | join(',') }}" data-maintainer="{{ plugin.maintainer or '' }}" data-usage="{{ pluginsSeen[plugin.uri] or 0 }}">
         <td>
-          <span class="plugin-name">{{ plugin.name }}</span>
+          {% if plugin.source %}<a class="plugin-name" href="{{ plugin.source }}">{{ plugin.name }}</a>{% else %}<span class="plugin-name">{{ plugin.name }}</span>{% endif %}
           {%- if plugin.comment %}
           <div class="plugin-comment-wrap">
             <div class="plugin-comment">{{ plugin.comment }}</div>
@@ -54,8 +54,8 @@ Every LV2 plugin available on pi-Stomp: {{ plugins.length }} in total. Filter by
         </td>
         <td data-label="Categories">{% if plugin.categories.length %}{{ plugin.categories | join(', ') }}{% else %}—{% endif %}</td>
         <td data-label="Usage" class="plugin-usage">{% if pluginsSeen[plugin.uri] %}{{ pluginsSeen[plugin.uri] }}{% else %}—{% endif %}</td>
-        <td data-label="Maintainer">{{ plugin.maintainer or '—' }}</td>
-        <td data-label="License">{{ plugin.license or '—' }}</td>
+        <td data-label="Author">{{ plugin.maintainer or '—' }}</td>
+        <td data-label="License">{{ plugin.license or 'None stated' }}</td>
         <td data-label="Version">{{ plugin.version or '—' }}</td>
       </tr>
       {%- endfor %}

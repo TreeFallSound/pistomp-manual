@@ -47,9 +47,9 @@ New to loading plugins? See [Plugins & Effects]({{ '/using/plugins/' | url }}) f
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| Super Whammy | MOD Team | GPL | [moddevices.com](http://moddevices.com) |
-| Drop | MOD Team | GPL | [moddevices.com](http://moddevices.com) |
-| MaPitchshift | DISTRHO | GPL | [distrho.sf.net](http://distrho.sf.net) |
-| AM pitchshifter | Steve Harris | GPL | [plugin.org.uk](http://plugin.org.uk) |
-| Pitchotto | SHIRO (Nino de Wit) | ISC | [github.com/ninodewit/SHIRO-Plugins](https://github.com/ninodewit/SHIRO-Plugins) |
-| TAP Pitch Shifter | Tom Szilagyi | GPL | [moddevices.com](http://moddevices.com) |
+| Super Whammy | MOD Team | GPL-1.0-or-later | [moddevices.com](http://moddevices.com) |
+| Drop | MOD Team | GPL-1.0-or-later | [moddevices.com](http://moddevices.com) |
+| MaPitchshift | DISTRHO | LGPL-3.0 | [distrho.sf.net](http://distrho.sf.net) |
+| AM pitchshifter | Steve Harris | GPL-3.0 | [plugin.org.uk](http://plugin.org.uk) |
+| Pitchotto | SHIRO (Nino de Wit) | GPL-3.0 | [github.com/ninodewit/SHIRO-Plugins](https://github.com/ninodewit/SHIRO-Plugins) |
+| TAP Pitch Shifter | Tom Szilagyi | GPL-2.0-or-later | [moddevices.com](http://moddevices.com) |

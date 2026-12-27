@@ -49,9 +49,9 @@ New to loading plugins? See [Plugins & Effects]({{ '/using/plugins/' | url }}) f
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| GxTubeScreamer | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| GxSD1 | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxTubeScreamer | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxSD1 | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
 | TS-M1N3 | GuitarML | GPL-3.0 | [github.com/GuitarML/TS-M1N3](https://github.com/GuitarML/TS-M1N3) |
-| TAP Sigmoid Booster | Tom Szilagyi | GPL-2.0 | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
-| GxOverDriver | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| GxClubDrive | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| TAP Sigmoid Booster | Tom Szilagyi | GPL-2.0-or-later | [tap-plugins.sf.net](https://tap-plugins.sourceforge.net) |
+| GxOverDriver | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxClubDrive | Guitarix team | GPL-3.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |

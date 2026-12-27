@@ -71,12 +71,12 @@ If you'd rather stay in knob-land, **Bollie Delay XT** with tempo-synced ping-po
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| Tal-Dub-3 | TAL-Togu Audio Line | GPL | [tal-software.com](https://tal-software.com) |
-| Bollie Delay XT | Bollie | GPL | [ca9.eu/lv2](https://ca9.eu/lv2) |
-| Reverse Delay | Steve Harris | GPL | [plugin.org.uk](http://plugin.org.uk) |
-| rkr Echotron | Ryan Billing | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
-| Duck Delay Stereo | Guitarix team | GPL | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| AM pitchshifter | Steve Harris | GPL | [plugin.org.uk](http://plugin.org.uk) |
-| GxEcho-Stereo | Guitarix team | GPL | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| the infamous bent delay | Spencer Jackson | GPL-2.0 | [ssj71.github.io/infamousPlugins](http://ssj71.github.io/infamousPlugins) |
-| Modulay | SHIRO (Nino de Wit) | ISC | [github.com/ninodewit/SHIRO-Plugins](https://github.com/ninodewit/SHIRO-Plugins) |
+| Tal-Dub-3 | TAL-Togu Audio Line | GPL-2.0-only | [tal-software.com](https://tal-software.com) |
+| Bollie Delay XT | Bollie | GPL-3.0-or-later | [ca9.eu/lv2](https://ca9.eu/lv2) |
+| Reverse Delay | Steve Harris | GPL-3.0 | [plugin.org.uk](http://plugin.org.uk) |
+| rkr Echotron | Ryan Billing | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| Duck Delay Stereo | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| AM pitchshifter | Steve Harris | GPL-3.0 | [plugin.org.uk](http://plugin.org.uk) |
+| GxEcho-Stereo | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| the infamous bent delay | Spencer Jackson | GPL-2.0-or-later | [ssj71.github.io/infamousPlugins](http://ssj71.github.io/infamousPlugins) |
+| Modulay | SHIRO (Nino de Wit) | GPL-3.0 | [github.com/ninodewit/SHIRO-Plugins](https://github.com/ninodewit/SHIRO-Plugins) |

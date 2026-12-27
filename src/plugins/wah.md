@@ -49,8 +49,8 @@ MOD-UI will now map the incoming MIDI CC to that port automatically. Remember to
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| GxCrybaby | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Wah | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Switchless Wah | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Wahwah | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| rkr MuTroMojo | Ryan Billing | GPL-2.0 | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |
+| GxCrybaby | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Wah | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Switchless Wah | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Wahwah | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| rkr MuTroMojo | Ryan Billing | GPL-2.0-only | [github.com/ssj71/rkrlv2](https://github.com/ssj71/rkrlv2) |

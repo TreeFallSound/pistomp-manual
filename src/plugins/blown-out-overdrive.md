@@ -47,8 +47,8 @@ New to loading plugins? See [Plugins & Effects]({{ '/using/plugins/' | url }}) f
 
 | Plugin | Author | License | Homepage |
 |--------|--------|---------|----------|
-| GxSupersonic | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| GxAxisFace | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| CollisionDrive | Guitarix team | ISC | [github.com/brummer10/CollisionDrive](https://github.com/brummer10/CollisionDrive) |
-| GxFenderizer | Guitarix team | ISC | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
-| Freakclip | Pjotrompet | GPL-2.0+ | [github.com/pjotrompet/Freaked](https://github.com/pjotrompet/Freaked) |
+| GxSupersonic | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| GxAxisFace | Guitarix team | GPL-2.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| CollisionDrive | Guitarix team | 0BSD AND GPL-3.0-or-later | [github.com/brummer10/CollisionDrive](https://github.com/brummer10/CollisionDrive) |
+| GxFenderizer | Guitarix team | GPL-3.0-or-later | [guitarix.sourceforge.net](http://guitarix.sourceforge.net) |
+| Freakclip | Pjotrompet | GPL-2.0 | [github.com/pjotrompet/Freaked](https://github.com/pjotrompet/Freaked) |
