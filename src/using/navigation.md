@@ -22,7 +22,7 @@ The home screen shows the current pedalboard, active snapshot, and all plugins i
 - **Pedalboard name** (top) — click to open the pedalboard menu
 - **Snapshot name** (below pedalboard) — click to open the snapshot menu
 - **Plugin tiles** — each block represents a plugin in the chain. Filled = enabled, unfilled = bypassed
-- **Toolbar icons** (top right) — Wi-Fi status, audio settings, bypass, system menu. An asterisk here means [unsaved edits]({{ '/using/pedalboards/#unsaved-edits' | url }})
+- **Toolbar icons** (top right) — Wi-Fi status, audio settings, bypass, system menu. An asterisk here indicates [unsaved edits]({{ '/using/pedalboards/#unsaved-edits' | url }})
 
 ## Navigation encoder
 

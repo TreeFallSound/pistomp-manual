@@ -42,22 +42,20 @@ Changes you make — swapping plugins, re-wiring, tweaking parameters, toggling 
 
 ### Unsaved edits
 
-In versions after v3.4.2, an asterisk beside the Wi-Fi icon shows that you have unsaved edits. Click it to save, or to go back to the last saved version.
+An asterisk beside the Wi-Fi icon shows that you have unsaved edits. Click it to save, or to go back to the last saved version.
 
 <img src="{{ '/assets/images/lcd-unsaved-asterisk.png' | url }}" alt="Home screen with a cyan asterisk selected beside the Wi-Fi icon" class="figure-narrow">
 
-| Asterisk | What you edited |
-|----------|-----------------|
-| Orange | The pedalboard |
-| Cyan | The pedalboard, and the values in the current snapshot |
+| Asterisk | Meaning |
+|----------|---------|
+| Orange | The pedalboard has been edited. |
+| Cyan | The pedalboard, and its current snapshot, have been edited. |
 
 If you choose a different pedalboard from the LCD menu, pi-Stomp asks before it discards your edits. If you choose a different snapshot, it asks only when the asterisk is cyan.
 
 <img src="{{ '/assets/images/lcd-unsaved-prompt.png' | url }}" alt="Unsaved edits prompt with Back, Save, and Discard" class="figure-narrow">
 
-**Playing is not editing.** A change you make on the LCD or in MOD-UI is an edit. A change you make with a footswitch, or with a knob or expression pedal assigned to a parameter, is part of your performance. It does not light the asterisk, and pi-Stomp does not ask about it. To keep it, save the pedalboard.
-
-pi-Stomp also does not ask when you change the pedalboard or snapshot with a footswitch, a tweak encoder long-press, or MIDI. The change is immediate, and unsaved edits can be lost.
+The pedal considers changes made with bound footswitches, knobs, or expression pedals as a _performance_, not edits to the underlying pedalboard. Only changes made using the menu system on the pi-Stomp or through MOD-UI will be considered as pending edits to the saved pedalboard / snapshot(s).
 
 ### Where pedalboards are saved
 
