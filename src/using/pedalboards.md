@@ -37,8 +37,29 @@ Start there if you have a sound in your head and no idea which plugin makes it.
 
 Changes you make — swapping plugins, re-wiring, tweaking parameters, toggling bypass, on the LCD or in MOD-UI — are **not** saved automatically. To keep them:
 
-- **System Menu** → **Pedalboard Management** → **Save current pedalboard**
+- **System Menu** → **Boards** → **Save current pedalboard**
 - Or **Save** in MOD-UI
+
+### Unsaved edits
+
+In versions after v3.4.2, an asterisk beside the Wi-Fi icon shows that you have unsaved edits. Click it to save, or to go back to the last saved version.
+
+<img src="{{ '/assets/images/lcd-unsaved-asterisk.png' | url }}" alt="Home screen with a cyan asterisk selected beside the Wi-Fi icon" class="figure-narrow">
+
+| Asterisk | What you edited |
+|----------|-----------------|
+| Orange | The pedalboard |
+| Cyan | The pedalboard, and the values in the current snapshot |
+
+If you choose a different pedalboard from the LCD menu, pi-Stomp asks before it discards your edits. If you choose a different snapshot, it asks only when the asterisk is cyan.
+
+<img src="{{ '/assets/images/lcd-unsaved-prompt.png' | url }}" alt="Unsaved edits prompt with Back, Save, and Discard" class="figure-narrow">
+
+**Playing is not editing.** A change you make on the LCD or in MOD-UI is an edit. A change you make with a footswitch, or with a knob or expression pedal assigned to a parameter, is part of your performance. It does not light the asterisk, and pi-Stomp does not ask about it. To keep it, save the pedalboard.
+
+pi-Stomp also does not ask when you change the pedalboard or snapshot with a footswitch, a tweak encoder long-press, or MIDI. The change is immediate, and unsaved edits can be lost.
+
+### Where pedalboards are saved
 
 Each pedalboard is a bundle under `/home/pistomp/data/.pedalboards/`. Snapshots and per-pedalboard config overrides live inside that bundle, so saving the pedalboard is also what saves your snapshots. Back the directory up and you've backed up every rig you've made.
 
