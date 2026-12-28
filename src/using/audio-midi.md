@@ -32,8 +32,10 @@ On v3, each input has an LED that shows its peak level:
 |-----|-------------|
 | Off | Below −40 dBFS |
 | Green | −40 dBFS or higher |
-| Yellow | 6 dB or less below clipping |
-| Red | Clipped |
+| Yellow | −6 dBFS or higher |
+| Red | 0 dBFS: the input clipped |
+
+If Input Gain is below −5 dB, the input clips before 0 dBFS. Yellow and red then come on at lower levels.
 
 The LEDs show the level before your plugins. A high-gain board can make sound while the LED is off.
 
