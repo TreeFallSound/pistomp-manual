@@ -20,11 +20,22 @@ Open it from the **Audio & MIDI** icon in the LCD toolbar.
 
 While in the menu, Tweak2/3 control your pi-Stomp's input gain and output volume, respectively.
 
-* Input Gain sets how hot your instrument hits the converter. Play your loudest passage and turn it down until the input LEDs stay out of the red. Red means the input clipped. Yellow means it came within 2 dB. Below −5 dB, Input Gain does not prevent clipping: turn down your instrument instead.
+* Input Gain sets how hot your instrument hits the converter. Play your loudest passage and turn it down until the input LEDs do not turn red. Below −5 dB, Input Gain does not prevent clipping: turn down your instrument instead.
 
 * Output Volume is the level going to the amp or front-of-house, and is almost always available via the Tweak3/Vol control on your pi-Stomp.
 
 These values are stored in `settings.yml`.
+
+On v3, each input has an LED that shows its peak level:
+
+| LED | Input level |
+|-----|-------------|
+| Off | Below −40 dBFS |
+| Green | −40 dBFS or higher |
+| Yellow | 6 dB or less below clipping |
+| Red | Clipped |
+
+The LEDs show the level before your plugins. A high-gain board can make sound while the LED is off.
 
 > pi-Stomp v2: Instead of exposing a software volume control, your hardware has a dual-gang rotary pot connected directly to the output jacks.
 
