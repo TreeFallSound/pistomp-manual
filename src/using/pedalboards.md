@@ -51,11 +51,13 @@ An asterisk beside the Wi-Fi icon shows that you have unsaved edits. Click it to
 | Orange | The pedalboard has been edited. |
 | Cyan | The pedalboard, and its current snapshot, have been edited. |
 
-If you choose a different pedalboard from the LCD menu, pi-Stomp asks before it discards your edits. If you choose a different snapshot, it asks only when the asterisk is cyan.
+If you have unsaved edits and choose a different pedalboard from the LCD menu, a prompt appears with Back, Save and Discard. When you choose a different snapshot, the prompt appears only if you have changed a parameter or bypassed a plugin since loading or saving the current one. Other edits, such as adding a plugin or moving a cable, aren't affected by changing snapshots.
+
+There is no prompt when you change snapshots with a footswitch. Any unsaved parameter and bypass changes are lost.
 
 <img src="{{ '/assets/images/lcd-unsaved-prompt.png' | url }}" alt="Unsaved edits prompt with Back, Save, and Discard" class="figure-narrow">
 
-The pedal considers changes made with bound footswitches, knobs, or expression pedals as a _performance_, not edits to the underlying pedalboard. Only changes made using the menu system on the pi-Stomp or through MOD-UI will be considered as pending edits to the saved pedalboard / snapshot(s).
+Changes you make with bound footswitches, knobs or expression pedals are part of your _performance_ and don't count as edits. Only changes made through the pi-Stomp's menus or MOD-UI do.
 
 ### Where pedalboards are saved
 
