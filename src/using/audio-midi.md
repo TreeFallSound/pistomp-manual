@@ -18,15 +18,17 @@ Open it from the **Audio & MIDI** icon in the LCD toolbar.
 
 ## Input gain and output volume
 
-While in the menu, Tweak2/3 control your pi-Stomp's input gain and output volume, respectively.
+In this menu, Tweak2 sets Input Gain and Tweak3 sets Output Volume. pi-Stomp remembers both when you turn it off.
 
-* Input Gain sets how hot your instrument hits the converter. Play your loudest passage and turn it down until the input LEDs do not turn red. Below −5 dB, Input Gain does not prevent clipping: turn down your instrument instead.
+### Input Gain
 
-* Output Volume is the level going to the amp or front-of-house, and is almost always available via the Tweak3/Vol control on your pi-Stomp.
+Input Gain is how much of your instrument's signal goes into your pedalboard. To set it:
 
-These values are stored in `settings.yml`.
+1. Play as loud as you ever will.
+2. If an input LED turns red, turn Input Gain down.
+3. If it still turns red at −4.5 dB, turn down your instrument.
 
-On v3, each input has an LED that shows its peak level:
+v2 has no input LEDs. Listen for distortion instead.
 
 | LED | Input level |
 |-----|-------------|
@@ -35,11 +37,13 @@ On v3, each input has an LED that shows its peak level:
 | Yellow | −6 dBFS or higher |
 | Red | 0 dBFS: the input clipped |
 
-If Input Gain is below −5 dB, the input clips before 0 dBFS. Yellow and red then come on at lower levels.
+Why stop at −4.5 dB? The input can only take so much signal, and Input Gain comes after it. If your instrument is too loud for the input, less gain makes the clipped sound quieter, but it is still clipped. Below −4.5 dB, yellow and red come on at lower levels to show this.
 
 The LEDs show the level before your plugins. A high-gain board can make sound while the LED is off.
 
-> pi-Stomp v2: Instead of exposing a software volume control, your hardware has a dual-gang rotary pot connected directly to the output jacks.
+### Output Volume
+
+Output Volume is how loud pi-Stomp is going to your amp or front-of-house. On v3, Tweak3 usually controls it outside this menu too. On v2, use the volume knob on the pedal: it connects directly to the output jacks.
 
 ## Global EQ
 

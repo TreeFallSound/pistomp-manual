@@ -48,7 +48,7 @@ If the audio sounds distorted (in a bad way) or the input clipping LEDs turn red
 
 1. Rotate the Navigation encoder to highlight the Audio toolbar icon (top right)
 2. Click to open the Audio menu
-3. Select **Input Gain** and turn it down until loud strums no longer clip. If they still clip at −5 dB, turn down your instrument instead
+3. Select **Input Gain** and turn it down until loud strums no longer clip. If they still clip at −4.5 dB, turn down your instrument instead
 
 ## Make music
 
