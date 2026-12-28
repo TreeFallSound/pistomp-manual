@@ -349,7 +349,8 @@ If you edit the snapshots in MOD-UI, pi-Stomp detects the change and re-preps th
 
 Some settings are saved without needing to save a pedalboard:
 
-- **Input gain** — set from the Audio & MIDI panel
-- **Headphone volume** — set from the Audio & MIDI panel
+- **Input Gain**
+- **Output Volume**
+- **Global EQ**
 
-These live in `/home/pistomp/data/config/settings.yml`.
+Set them from the [Audio & MIDI]({{ '/using/audio-midi/' | url }}) menu. They are stored with the sound card's settings, in `/var/lib/alsa/asound.state`. **Backup data** does not include them.

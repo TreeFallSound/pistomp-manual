@@ -196,7 +196,12 @@ If `/etc/default/jack` is missing, `jackdrc` exits 1 and systemd's `Restart=alwa
 
 ## Settings store
 
-Runtime settings like input gain and headphone volume are stored in `/home/pistomp/data/config/settings.yml`. These persist across reboots without needing to save a pedalboard.
+These persist across reboots without needing to save a pedalboard:
+
+| Setting | Stored in |
+|---------|-----------|
+| Input Gain, Output Volume, global EQ | `/var/lib/alsa/asound.state`, written by `alsactl store` |
+| Current bank, bypass preference, tuner input and mute, metronome on/off and level | `/home/pistomp/data/config/settings.yml` |
 
 ## First boot
 
