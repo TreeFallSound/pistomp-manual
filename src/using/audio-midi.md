@@ -22,11 +22,11 @@ In this menu, Tweak2 sets Input Gain and Tweak3 sets Output Volume. pi-Stomp rem
 
 ### Input Gain
 
-Input Gain is how much of your instrument's signal goes into your pedalboard. To set it:
+Input Gain is how much of your instrument's signal goes into your pedalboard. New pedals start at −9 dB, which leaves room for plugins that boost the signal. To set it:
 
 1. Play as loud as you ever will.
-2. If an input LED turns red, turn Input Gain down.
-3. If it still turns red at −4.5 dB, turn down your instrument.
+2. If an input LED turns red and Input Gain is above −4.5 dB, turn Input Gain down.
+3. If it turns red at −4.5 dB or lower, turn down your instrument.
 
 v2 has no input LEDs. Listen for distortion instead.
 
@@ -37,7 +37,7 @@ v2 has no input LEDs. Listen for distortion instead.
 | Yellow | −6 dBFS or higher |
 | Red | 0 dBFS: the input clipped |
 
-Why stop at −4.5 dB? The input can only take so much signal, and Input Gain comes after it. If your instrument is too loud for the input, less gain makes the clipped sound quieter, but it is still clipped. Below −4.5 dB, yellow and red come on at lower levels to show this.
+Why −4.5 dB? The input can only take so much signal, and Input Gain comes after it. If your instrument is too loud for the input, less gain makes the clipped sound quieter, but it is still clipped. Below −4.5 dB, yellow and red come on at lower levels to show this.
 
 The LEDs show the level before your plugins. A high-gain board can make sound while the LED is off.
 
