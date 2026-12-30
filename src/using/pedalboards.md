@@ -37,8 +37,29 @@ Start there if you have a sound in your head and no idea which plugin makes it.
 
 Changes you make — swapping plugins, re-wiring, tweaking parameters, toggling bypass, on the LCD or in MOD-UI — are **not** saved automatically. To keep them:
 
-- **System Menu** → **Pedalboard Management** → **Save current pedalboard**
+- **System Menu** → **Boards** → **Save current pedalboard**
 - Or **Save** in MOD-UI
+
+### Unsaved edits
+
+An asterisk beside the Wi-Fi icon shows that you have unsaved edits. Click it to save, or to go back to the last saved version.
+
+<img src="{{ '/assets/images/lcd-unsaved-asterisk.png' | url }}" alt="Home screen with a cyan asterisk selected beside the Wi-Fi icon" class="figure-narrow">
+
+| Asterisk | Meaning |
+|----------|---------|
+| Orange | The pedalboard has been edited. |
+| Cyan | The pedalboard, and its current snapshot, have been edited. |
+
+If you have unsaved edits and choose a different pedalboard from the LCD menu, a prompt appears with Back, Save and Discard. When you choose a different snapshot, the prompt appears only if you have changed a parameter or bypassed a plugin since loading or saving the current one. Other edits, such as adding a plugin or moving a cable, aren't affected by changing snapshots.
+
+There is no prompt when you change snapshots with a footswitch. Any unsaved parameter and bypass changes are lost.
+
+<img src="{{ '/assets/images/lcd-unsaved-prompt.png' | url }}" alt="Unsaved edits prompt with Back, Save, and Discard" class="figure-narrow">
+
+Changes you make with bound footswitches, knobs or expression pedals are part of your _performance_ and don't count as edits. Only changes made through the pi-Stomp's menus or MOD-UI do.
+
+### Where pedalboards are saved
 
 Each pedalboard is a bundle under `/home/pistomp/data/.pedalboards/`. Snapshots and per-pedalboard config overrides live inside that bundle, so saving the pedalboard is also what saves your snapshots. Back the directory up and you've backed up every rig you've made.
 
